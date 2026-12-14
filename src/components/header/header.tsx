@@ -18,7 +18,7 @@ const Header = () => {
         {/* Logo + Name */}
         <Link href="/" className="flex items-center">
           <Image
-            src="/assets/logo.png"
+            src="/assets/js.png"
             alt="Logo"
             width={70}
             height={70}
@@ -47,8 +47,8 @@ const Header = () => {
             </Link>
           ))}
 
-            {/* Source Code */}
-            {/* <Link
+          {/* Source Code */}
+          {/* <Link
               href={LINKS.sourceCode}
               target="_blank"
               rel="noreferrer noopener"
@@ -56,7 +56,7 @@ const Header = () => {
             >
               Source Code
             </Link> */}
-          
+
         </div>
 
         {/* Additional Components */}
@@ -91,10 +91,10 @@ const Header = () => {
                 {link.title}
               </Link>
             ))}
-            
+
           </div>
 
-          
+
         </div>
       )}
     </div>

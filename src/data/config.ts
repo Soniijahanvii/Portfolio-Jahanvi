@@ -1,38 +1,37 @@
 const config = {
-  title: "Laksh Jain | UI/UX Designer",
+  title: "Jahanvi Soni | Web Developer",
   description: {
-    long: " Discover the portfolio of Laksh,  a UI/UX Designer with a passion for creating captivating user experiences.",
-    short:
-      "Discover the portfolio of Laksh,  a UI/UX Designer with a passion for creating captivating user experiences.",
+    long: "Discover the portfolio of Jahanvi, a Frontend Developer passionate about building modern, responsive, and engaging digital experiences.",
+short: "Discover the portfolio of Jahanvi, a Frontend Developer passionate about creating beautiful and user-friendly web experiences.",
   },
   keywords: [
-    "Laksh Jain",
-    "Lakshjain",
-    "jainlaksh0507@gmail.com",
-    "Laksh Jain portfolio",
+    "Jahanvi Soni",
+    "JahanviSoni",
+    "jahanvisoni72@gmail.com",
+    "Jahanvi Soni portfolio",
     "portfolio",
-    "UI/UX",
+    "Frontend Developer",
     // "Mobile App",
-    // "App Development",
+    "Web Development",
     // "Android App",
     // "iOS App",
     "creative",
     "creative Designer",
-    // "creative technologist",
+    "creative technologist",
   ],
-  author: "Laksh Jain",
-  email: "jainlaksh0507@gmail.com",
-  site: "https://nayanmehta.com",
+  author: "Jahanvi Soni",
+  email: "jahanvisoni72@gmail.com",
+  site: "#",
 
   get ogImg() {
     return this.site + "";
   },
   social: {
     twitter: "",
-    linkedin: "https://www.linkedin.com/in/laksh0507/",
+    linkedin: "https://www.linkedin.com/in/jahanvi-soni-4135a9216/",
     instagram: "",
     facebook: "",
-    github: "https://github.com/jainlaksh0507-code",
+    github: "https://github.com/Soniijahanvii",
   },
 };
 export { config };

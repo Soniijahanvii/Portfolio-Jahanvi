@@ -2,6 +2,7 @@ import AceTernityLogo from "@/components/logos/aceternity";
 // import SlideShow from "@/components/slide-show";
 import { Button } from "@/components/ui/button";
 import { TypographyH3, TypographyP } from "@/components/ui/typography";
+import { MonitorSmartphone } from "lucide-react";
 import {
   ArrowDownUpIcon,
   ArrowUpRight,
@@ -52,7 +53,7 @@ import {
   SiGoogleadsense,
   SiPaypal,
   SiFigma,
-  SiCanva, SiFramer, SiInvision, SiSketch, SiAdobexd
+  SiCanva, SiFramer, SiInvision, SiSketch, SiAdobexd, SiAngular, SiPostman, SiWordpress, SiWoo ,SiPhp ,SiMysql
 
 } from "react-icons/si";
 import { TbBrandFramerMotion } from "react-icons/tb";
@@ -449,6 +450,51 @@ const PROJECT_SKILLS = {
     fg: "#0D47A1",
     icon: <SiCanva />,
   },
+
+
+  angular: {
+    title: "Angular",
+    bg: "black",
+    fg: "white",
+    icon: <SiAngular />,
+  },
+  apiIntegration: {
+    title: "API Integration",
+    bg: "black",
+    fg: "white",
+    icon: <SiPostman />,
+  },
+  responsiveDesign: {
+    title: "Responsive Design",
+    bg: "black",
+    fg: "white",
+    icon: <MonitorSmartphone />,
+  },
+  wordpress: {
+    title: "WordPress",
+    bg: "black",
+    fg: "white",
+    icon: <SiWordpress />,
+  },
+  woocommerce: {
+    title: "WooCommerce",
+    bg: "black",
+    fg: "white",
+    icon: <SiWoo />,
+  },
+php: {
+  title: "PHP",
+  bg: "black",
+  fg: "white",
+  icon: <SiPhp />,
+},
+sql: {
+  title: "SQL",
+  bg: "black",
+  fg: "white",
+  icon: <SiMysql />,
+},
+
 };
 export type Project = {
 
@@ -469,240 +515,349 @@ export type Project = {
   intigrationTechnologies?: string[];
 };
 const projects: Project[] = [
-  // +Food Delivery App
-  //   {
-  //     // 01. AI Docker file optimizer project
-  //     id: "Fabrico Laundry App",
-  //     category: "Designed a App for tier 1 & 2 cities",
-  //     title: "FabricoLaundryApp",
-  //     src: "/assets/projects-screenshots/supraa/supraa.jpeg",
-  //     screenshots: ["1.png", "2.png", "3.png"],
-  //     intigrationTechnologies: [
-  //   "Figma UI/UX Design",
-  //   "Wireframing & Prototyping",
-  //   "Design Systems & Components",
-  //   "User Flow & Journey Mapping",
-  //   "Interactive Prototypes (Figma)",
-  //   "Collaboration with Developers & Stakeholders",
-  // ],
-
-  // skills: {
-  //   design: [
-  //     PROJECT_SKILLS.figma,
-  //     PROJECT_SKILLS.uiDesign,
-  //     PROJECT_SKILLS.uxResearch,
-  //     PROJECT_SKILLS.wireframing,
-  //     PROJECT_SKILLS.prototyping,
-  //     PROJECT_SKILLS.designSystems,
-  //   ],
-  //       backend: [],
-  //     },
-  //     video: "/assets/projects-screenshots/supraa/supraa.mp4",
-  //     playStore: "https://play.google.com/store/apps/details?id=com.supraa",
-  //     appStore: "https://apps.apple.com/in/app/supraa/id6743932127",
-  //     // apkDownload:
-  //     //   "https://play.google.com/store/apps/details?id=com.supraa.supraa",
-
-  //     get content() {
-  //       return (
-  //         <div>
-  //           <TypographyP className="font-mono ">
-  //             Supraa is a grocery and food delivery app that allows users to order
-  //             food from their favorite restaurants and have it delivered to their
-  //             doorstep.
-  //             <br />
-  //           </TypographyP>
-
-  //           <TypographyH3 className="my-4 mt-8">
-  //             App Architecture Flow
-  //           </TypographyH3>
-  //           <p className="font-mono mb-2">
-  //             The app architecture flow is as follows:
-  //             <br />
-  //             1.User can login and signup using email and password.
-  //             <br />
-  //             2.User can view the list of restaurants and food items.
-  //             <br />
-  //             3.User can add food items to the cart and place an order.
-  //             <br />
-  //             4.User can view the order status and track the delivery.
-  //             <br />
-  //           </p>
-
-  //           <TypographyH3 className="my-4 mt-8">
-  //             Intigration Technologies
-  //           </TypographyH3>
-  //           <p className="font-mono mb-2">
-  //             The intigration technologies are as follows:
-  //             <br />
-  //             {this.intigrationTechnologies?.map((tech, index) => (
-  //               <p key={index} className="font-mono mb-2">
-  //                 {index + 1}. {tech}
-  //               </p>
-  //             ))}
-  //           </p>
-
-  //           <ProjectsLinks
-  //             playStore={this.playStore}
-  //             appStore={this.appStore}
-  //             apkDownload={this.apkDownload}
-  //           />
-  //           {/* <SlideShow
-  //             images={[{ image : `${BASE_PATH}/aidockerfileoptimizer/1.png` , title : "AI Dockerfile Optimizer" },
-  //               { image : `${BASE_PATH}/aidockerfileoptimizer/2.png` , title : "AI Dockerfile Optimizer" },
-  //               { image : `${BASE_PATH}/aidockerfileoptimizer/3.png` , title : "AI Dockerfile Optimizer" },
-  //             ]}
-  //           /> */}
-  //         </div>
-  //       );
-  //     },
-  //   },
   {
-    id: "website-animation",
+    id: "sirican-hrms-dashboard",
     type: "web",
-    category: "Designed an app for Tier 1 & Tier 2 cities",
-    title: "Wesite Hero Animation",
-    live: "https://www.figma.com/design/CbOaWTCsRERoomYFdbh28b/Website-hero-animation--Community-?node-id=1-419&p=f",
-    src: "/assets/projects-screenshots/websiteHeroAnimation/website-animation.png",
-    screenshots: ["1.png", "2.png", "3.png"],
-
+    category: "Developed an HRMS Dashboard",
+    title: "Sirican HRMS Dashboard",
+    live: "https://clockin.sirican.digital/",
+    src: "/assets/projects-screenshots/Sirican-dashboard/dashboard.png",
+    screenshots: [],
+    video: "/assets/projects-screenshots/Sirican-dashboard/Dashboard.mp4",
     intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Wireframing & Prototyping",
-      "Design Systems & Components",
-      "User Flow & Journey Mapping",
-      "Interactive Prototypes (Figma)",
-      "Collaboration with Developers & Stakeholders",
+      "React.js",
+      "Tailwind CSS",
+      "Employee Attendance Management",
+      "Punch In / Punch Out",
+      "Leave Management",
+      "Attendance Dashboard",
     ],
-
     skills: {
       design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
+        PROJECT_SKILLS.react,
+        PROJECT_SKILLS.tailwind,
+        PROJECT_SKILLS.php,
+        PROJECT_SKILLS.apiIntegration,
+        PROJECT_SKILLS.responsiveDesign,
       ],
       backend: [],
     },
-
-    video: "/assets/projects-screenshots/websiteHeroAnimation/website-animation.mp4",
-
     get content() {
       return (
         <div>
           <TypographyP className="font-mono">
-            Fabrico is a laundry service mobile application designed for users in
-            Tier 1 and Tier 2 cities. The app provides a seamless experience for
-            booking laundry services, tracking orders, and ensuring timely delivery.
+            Sirican HRMS is a full-stack employee management and attendance
+            system. I developed the frontend dashboard using React.js and
+            Tailwind CSS, along with the backend in PHP. I integrated the
+            frontend with PHP APIs and a MySQL database to store, retrieve,
+            and manage employee records dynamically. All attendance, punch
+            in/out, and leave request data is connected to the backend and
+            stored in database tables.
           </TypographyP>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Flow
+            Key Features
           </TypographyH3>
-
           <p className="font-mono mb-2">
-            1. User onboarding with simple and intuitive screens.
+            1. Employee attendance tracking with database-connected records.
             <br />
-            2. Browse laundry services and select required options.
+            2. Punch in and punch out functionality with records saved in MySQL.
             <br />
-            3. Schedule pickup and delivery slots.
+            3. Leave request submission and management.
             <br />
-            4. Real-time order tracking and status updates.
+            4. Attendance summaries and employee activity views.
             <br />
-            5. Smooth checkout and confirmation flow.
+            5. Dynamic data fetching and updates through PHP APIs.
+            <br />
+            6. Backend validation and database record management.
+            <br />
+            7. CRUD operations for attendance and leave records.
           </p>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
+            Technologies & Backend Implementation
           </TypographyH3>
-
           <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>
-                {index + 1}. {tech}
-              </p>
-            ))}
+            1. React.js – Frontend Development.
+            <br />
+            2. Tailwind CSS – Responsive UI Styling.
+            <br />
+            3. PHP – Backend Development and API Handling.
+            <br />
+            4. MySQL – Database Management.
+            <br />
+            5. REST API Integration – Frontend and Backend Connection.
+            <br />
+            6. CRUD Operations – Creating, Reading, Updating, and Managing Records.
           </div>
+
+          <ProjectsLinks live={this.live} />
         </div>
       );
     },
   },
   {
-    id: "landing-page",
-    type: "web",
-    category: "Designed an app for Tier 1 & Tier 2 cities",
-    title: "Landing Page",
-    live: "https://www.figma.com/design/GRojk6aSXQnwsn5dlKGJ1Q/Natural-handicraft-Landing-page?node-id=0-1&p=f",
-    src: "/assets/projects-screenshots/LandingPage/landing-page.png",
-    screenshots: ["1.png", "2.png", "3.png"],
+  id: "rie-website",
+  type: "web",
+  category: "Full-Stack Event Management Website",
+  title: "RIE 2027",
 
-    intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Wireframing & Prototyping",
-      "Design Systems & Components",
-      "User Flow & Journey Mapping",
-      "Interactive Prototypes (Figma)",
-      "Collaboration with Developers & Stakeholders",
+  live: "https://www.rie2027.co.in/",
+
+  src: "/assets/projects-screenshots/RIE/RIE.png",
+  screenshots: ["1.png", "2.png", "3.png"],
+
+  intigrationTechnologies: [
+    "React.js Frontend Development",
+    "Tailwind CSS Responsive UI",
+    "Node.js Backend Development",
+    "SQL Database Integration",
+    "MySQL Workbench",
+    "REST API Integration",
+    "Hotel Booking Management System",
+    "Database-Based User Authentication",
+    "Automated Excel Data Synchronization",
+    "Scheduled Data Fetching Every 3 Hours",
+    "Dynamic MYEO Activity Management",
+    "Frontend and Backend Integration",
+  ],
+
+  skills: {
+    design: [
+      PROJECT_SKILLS.react,
+      PROJECT_SKILLS.tailwind,
+      PROJECT_SKILLS.node,
+      PROJECT_SKILLS.sql,
+      PROJECT_SKILLS.apiIntegration,
+      PROJECT_SKILLS.responsiveDesign,
     ],
+    backend: [],
+  },
 
+  video: "/assets/projects-screenshots/RIE/RIE.mp4",
+
+  get content() {
+    return (
+      <div>
+        <TypographyP className="font-mono">
+          RIE 2027 is an event management website where I developed
+          two major modules: Hotel Booking and MYEO (MyEO). Both
+          modules are connected to a Node.js backend and SQL database.
+          I worked on frontend development, backend API integration,
+          database connectivity, and automated data synchronization
+          to manage registered users, hotel bookings, and event-related
+          activities dynamically.
+        </TypographyP>
+
+        <TypographyH3 className="my-4 mt-8">
+          Hotel Booking Module
+        </TypographyH3>
+
+        <p className="font-mono mb-2">
+          1. Developed two hotel booking pages with complete frontend
+          and backend integration.
+          <br />
+          2. Implemented database-based access control so only users
+          whose records exist in the database can access the page.
+          <br />
+          3. Integrated an Excel sheet with an automated data-fetching
+          process that runs every 3 hours.
+          <br />
+          4. Automatically checks for new entries in the Excel sheet.
+          <br />
+          5. Newly fetched records are automatically saved in the SQL
+          database.
+          <br />
+          6. Restricted hotel booking form access to eligible registered
+          users.
+          <br />
+          7. Integrated backend APIs for form submission and booking
+          data management.
+        </p>
+
+        <TypographyH3 className="my-4 mt-8">
+          MYEO Module
+        </TypographyH3>
+
+        <p className="font-mono mb-2">
+          1. Developed the MYEO page to display event-related activities.
+          <br />
+          2. Connected the page directly with the RIE application.
+          <br />
+          3. Integrated APIs to fetch and display dynamic activity data.
+          <br />
+          4. Implemented database connectivity for activity-related
+          information.
+          <br />
+          5. Created dynamic sections to display relevant event
+          information.
+        </p>
+
+        <TypographyH3 className="my-4 mt-8">
+          Backend & Database Implementation
+        </TypographyH3>
+
+        <p className="font-mono mb-2">
+          1. Node.js – Backend Development and API Handling.
+          <br />
+          2. SQL – Database Management and Data Storage.
+          <br />
+          3. MySQL Workbench – Database Queries and Management.
+          <br />
+          4. REST APIs – Frontend and Backend Communication.
+          <br />
+          5. Excel Integration – Automated Data Fetching.
+          <br />
+          6. Scheduled Automation – Synchronization Every 3 Hours.
+          <br />
+          7. Database Access Control – Registered User Validation.
+        </p>
+
+        <TypographyH3 className="my-4 mt-8">
+          Technologies Used
+        </TypographyH3>
+
+        <div className="font-mono mb-2">
+          {this.intigrationTechnologies?.map((tech, index) => (
+            <p key={index}>
+              {index + 1}. {tech}
+            </p>
+          ))}
+        </div>
+
+        <ProjectsLinks live={this.live} />
+      </div>
+    );
+  },
+},
+  {
+    id: "wedding-website",
+    type: "web",
+    category: "Developed a Wedding Website",
+    title: "Wedding Website",
+    live: "https://virajanastasiiawedding.com/",
+    src: "/assets/projects-screenshots/wedding-web/wedding-web.png",
+    screenshots: [],
+    video: "/assets/projects-screenshots/Wedding-web/wedding-web.mp4",
+    intigrationTechnologies: [],
     skills: {
-      design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
-      ],
+      design: [],
       backend: [],
     },
-
-    video: "/assets/projects-screenshots/LandingPage/landing-page.mp4",
     get content() {
       return (
         <div>
           <TypographyP className="font-mono">
-            Fabrico is a laundry service mobile application designed for users in
-            Tier 1 and Tier 2 cities. The app provides a seamless experience for
-            booking laundry services, tracking orders, and ensuring timely delivery.
+            A wedding website developed using React.js and Tailwind CSS to
+            provide guests with an elegant, responsive, and user-friendly
+            online experience. I integrated the website form with Google
+            Sheets, so all guest submissions are automatically stored in
+            Google Sheets for easy access and management.
           </TypographyP>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Flow
+            Key Features
           </TypographyH3>
-
           <p className="font-mono mb-2">
-            1. User onboarding with simple and intuitive screens.
+            1. Elegant and responsive wedding website design.
             <br />
-            2. Browse laundry services and select required options.
+            2. Wedding details and event information for guests.
             <br />
-            3. Schedule pickup and delivery slots.
+            3. Interactive form for guest submissions.
             <br />
-            4. Real-time order tracking and status updates.
+            4. Google Sheets integration to store form entries automatically.
             <br />
-            5. Smooth checkout and confirmation flow.
+            5. Easy access and management of guest responses.
+            <br />
+            6. User-friendly experience across desktop and mobile devices.
           </p>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
+            Technologies & Implementation
           </TypographyH3>
-
           <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>
-                {index + 1}. {tech}
-              </p>
-            ))}
+            1. React.js – Frontend Development.
+            <br />
+            2. Tailwind CSS – Responsive UI Styling.
+            <br />
+            3. Google Sheets – Storing Guest Form Submissions.
+            <br />
+            4. Form Integration – Connecting the Website Form with Google Sheets.
+            <br />
+            5. Responsive Design – Optimized for Different Screen Sizes.
           </div>
+
+          <ProjectsLinks live={this.live} />
         </div>
       );
     },
   },
-
-
   {
+    id: "hrh-hotels-website",
+    type: "web",
+    category: "Developed a Hotel Website",
+    title: "HRH Hotels Website",
+    live: "https://hrhhotels.sirican.digital/",
+    src: "/assets/projects-screenshots/HRH/hrh.png",
+    screenshots: [],
+    video: "/assets/projects-screenshots/HRH/HRH.mp4",
+    intigrationTechnologies: [],
+    skills: {
+      design: [],
+      backend: [],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono">
+            HRH Hotels is a hotel website developed using React.js and
+            Tailwind CSS. I worked on integrating the hotel booking
+            functionality with APIs, where hotel details are dynamically
+            fetched based on the selected check-in and check-out dates.
+            This integration helps display relevant hotel information
+            according to the guest selected booking dates.
+          </TypographyP>
+
+          <TypographyH3 className="my-4 mt-8">
+            Key Features
+          </TypographyH3>
+          <p className="font-mono mb-2">
+            1. Responsive hotel website developed using React.js and Tailwind CSS.
+            <br />
+            2. Hotel details fetched dynamically through API integration.
+            <br />
+            3. Check-in and check-out date selection.
+            <br />
+            4. API integration to retrieve hotel details based on selected dates.
+            <br />
+            5. Dynamic display of hotel information.
+            <br />
+            6. User-friendly hotel browsing and booking experience.
+            <br />
+            7. Responsive layout for desktop and mobile devices.
+          </p>
+
+          <TypographyH3 className="my-4 mt-8">
+            Technologies & Implementation
+          </TypographyH3>
+          <div className="font-mono mb-2">
+            1. React.js – Frontend Development.
+            <br />
+            2. Tailwind CSS – Responsive UI Styling.
+            <br />
+            3. API Integration – Fetching Dynamic Hotel Details.
+            <br />
+            4. Check-in / Check-out – Date-Based Hotel Data Fetching.
+            <br />
+            5. Dynamic Data Rendering – Displaying API Response on the Website.
+          </div>
+
+          <ProjectsLinks live={this.live} />
+        </div>
+      );
+    },
+  }
+  , {
     id: "dfurn-ui",
     type: "web",
     category: "Designed a Furniture Website",
@@ -723,12 +878,11 @@ const projects: Project[] = [
 
     skills: {
       design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
+        PROJECT_SKILLS.angular,
+        PROJECT_SKILLS.html,
+        PROJECT_SKILLS.css,
+        PROJECT_SKILLS.apiIntegration,
+        PROJECT_SKILLS.responsiveDesign,
       ],
       backend: [],
     },
@@ -739,38 +893,47 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono">
-            Dfurn is a modern furniture website UI design focused on delivering a
-            premium browsing experience. The design emphasizes clean layouts,
-            elegant typography, and seamless navigation for showcasing furniture products.
+            Dfurn is a modern furniture website developed using Angular.
+            I worked on the frontend development, creating a clean,
+            responsive, and user-friendly interface to showcase furniture
+            products. I also integrated APIs to fetch and display dynamic
+            data on the website. My contribution focused on frontend
+            development and API integration.
           </TypographyP>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Flow
+            Key Features
           </TypographyH3>
-
           <p className="font-mono mb-2">
-            1. Homepage with featured collections and categories.
+            1. Modern and responsive furniture website interface.
             <br />
-            2. Product listing with filters and sorting.
+            2. Homepage showcasing featured furniture collections and categories.
             <br />
-            3. Detailed product pages with images & specifications.
+            3. Product listing pages with dynamic data.
             <br />
-            4. Add to cart and smooth checkout flow.
+            4. API integration to fetch and display furniture product details.
             <br />
-            5. Fully responsive design across devices.
+            5. Clean layouts and easy navigation.
+            <br />
+            6. Responsive design for desktop, tablet, and mobile devices.
           </p>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
+            Technologies & Implementation
           </TypographyH3>
-
           <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>
-                {index + 1}. {tech}
-              </p>
-            ))}
+            1. Angular – Frontend Development.
+            <br />
+            2. API Integration – Fetching and Displaying Dynamic Data.
+            <br />
+            3. HTML – Website Structure.
+            <br />
+            4. CSS – Styling and Layout.
+            <br />
+            5. Responsive Design – Cross-Device Compatibility.
           </div>
+
+          <ProjectsLinks live={this.live} />
         </div>
       );
     },
@@ -797,12 +960,10 @@ const projects: Project[] = [
 
     skills: {
       design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
+        PROJECT_SKILLS.wordpress,
+        PROJECT_SKILLS.woocommerce,
+        PROJECT_SKILLS.apiIntegration,
+        PROJECT_SKILLS.responsiveDesign,
       ],
       backend: [],
     },
@@ -813,38 +974,52 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono">
-            Banyanroots is a modern grocery website UI designed to simplify online
-            grocery shopping. The design focuses on clean layouts, easy navigation,
-            and a smooth user experience for browsing and purchasing daily essentials.
+            Banyanroots is a modern e-commerce grocery website developed
+            using WordPress. I worked on website development, creating a
+            responsive and user-friendly online shopping experience. The
+            website includes e-commerce functionality that allows customers
+            to browse grocery products, view product details and pricing,
+            add items to their cart, and proceed with the shopping process.
+            I also integrated APIs to fetch and display dynamic product data.
           </TypographyP>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Flow
+            Key Features
           </TypographyH3>
 
           <p className="font-mono mb-2">
-            1. Homepage with featured categories and offers.
+            1. E-commerce grocery website with online shopping functionality.
             <br />
-            2. Product listing with filters and search functionality.
+            2. Homepage showcasing grocery categories and featured offers.
             <br />
-            3. Detailed product pages with pricing and descriptions.
+            3. Product listing with product details and pricing.
             <br />
-            4. Add to cart and seamless checkout experience.
+            4. Shopping cart functionality.
             <br />
-            5. Fully responsive design for desktop and mobile users.
+            5. API integration for fetching dynamic product information.
+            <br />
+            6. Easy product browsing and navigation.
+            <br />
+            7. Responsive design for desktop and mobile devices.
           </p>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
+            Technologies & Implementation
           </TypographyH3>
 
           <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>
-                {index + 1}. {tech}
-              </p>
-            ))}
+            1. WordPress – E-commerce Website Development.
+            <br />
+            2. WooCommerce – Online Shopping Functionality.
+            <br />
+            3. API Integration – Fetching Dynamic Product Data.
+            <br />
+            4. HTML & CSS – Website Structure and Styling.
+            <br />
+            5. Responsive Design – Cross-Device Compatibility.
           </div>
+
+          <ProjectsLinks live={this.live} />
         </div>
       );
     },
@@ -852,8 +1027,8 @@ const projects: Project[] = [
   {
     id: "hey-concrete-ui",
     type: "web",
-    category: "Designed a Wall Panel Website",
-    title: "Hey Concrete ",
+    category: "Developed a Wall Panel Website",
+    title: "Hey Concrete",
 
     live: "https://heyconcrete.com/",
 
@@ -861,24 +1036,22 @@ const projects: Project[] = [
     screenshots: ["1.png", "2.png", "3.png"],
 
     intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Modern Website Layout Design",
-      "Wireframing & Prototyping",
-      "Product Showcase Design",
-      "Landing Page Design",
-      "Design Systems & Components",
-      "Responsive Web Design (Desktop + Tablet)",
-      "Client Collaboration & Iterations",
+      "WordPress Website Development",
+      "Custom Website Development",
+      "Product Showcase & Display",
+      "Product Categories & Listings",
+      "Responsive Website Design",
+      "Contact & Inquiry Form Integration",
+      "Website Customization",
+      "Cross-Device Compatibility",
     ],
 
     skills: {
       design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
+        PROJECT_SKILLS.wordpress,
+        PROJECT_SKILLS.html,
+        PROJECT_SKILLS.css,
+        PROJECT_SKILLS.responsiveDesign,
       ],
       backend: [],
     },
@@ -889,26 +1062,33 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono">
-            Hey Concrete is a modern wall panel website designed to showcase premium
-            interior solutions. The design focuses on clean aesthetics, product
-            visibility, and a seamless browsing experience for users exploring wall
-            panel options.
+            Hey Concrete is a modern wall panel website developed using
+            WordPress to showcase premium interior wall panel solutions.
+            I worked on website development and customization, creating
+            a clean, responsive, and user-friendly interface to display
+            product collections, categories, textures, and finishes.
           </TypographyP>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Flow
+            Key Features
           </TypographyH3>
 
           <p className="font-mono mb-2">
-            1. Clean and minimal homepage highlighting premium wall panels.<br />
-            2. Product listing section with categories and filtering options.<br />
-            3. Detailed product pages with textures, finishes, and specifications.<br />
-            4. Smooth navigation with modern UI components.<br />
-            5. Contact and inquiry sections for lead generation.<br />
+            1. Modern homepage showcasing premium wall panel products.
+            <br />
+            2. Product categories and listing sections.
+            <br />
+            3. Product showcase with textures and finishes.
+            <br />
+            4. Contact and inquiry sections for customer enquiries.
+            <br />
+            5. Easy navigation and user-friendly interface.
+            <br />
+            6. Responsive layout for desktop, tablet, and mobile devices.
           </p>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
+            Technologies & Implementation
           </TypographyH3>
 
           <div className="font-mono mb-2">
@@ -918,6 +1098,8 @@ const projects: Project[] = [
               </p>
             ))}
           </div>
+
+          <ProjectsLinks live={this.live} />
         </div>
       );
     },
@@ -925,8 +1107,8 @@ const projects: Project[] = [
   {
     id: "vedanta-law-ui",
     type: "web",
-    category: "Designed a Law Firm Website",
-    title: "Vedanta Law Chambers ",
+    category: "Developed a Law Firm Website",
+    title: "Vedanta Law Chambers",
 
     live: "https://vedantalawchambers.com/",
 
@@ -934,23 +1116,22 @@ const projects: Project[] = [
     screenshots: ["1.png", "2.png", "3.png"],
 
     intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Professional Law Firm Layout",
-      "Wireframing & Prototyping",
+      "WordPress Website Development",
+      "Custom Website Development",
+      "Professional Law Firm Website Layout",
       "Service-Based Website Structure",
-      "Typography & Color Strategy",
+      "Attorney Profiles & Information Sections",
+      "Contact Form Integration",
+      "Website Customization",
       "Responsive Web Design",
-      "Client Requirement Analysis",
     ],
 
     skills: {
       design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
+        PROJECT_SKILLS.wordpress,
+        PROJECT_SKILLS.html,
+        PROJECT_SKILLS.css,
+        PROJECT_SKILLS.responsiveDesign,
       ],
       backend: [],
     },
@@ -961,234 +1142,34 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono">
-            Vedanta Law Chambers is a professional law firm website designed to
-            reflect trust, authority, and clarity. The UI focuses on clean layouts,
-            structured information, and easy navigation for legal services.
+            Vedanta Law Chambers is a professional law firm website
+            developed using WordPress. I worked on website development
+            and customization, creating a clean, professional, and
+            responsive interface that reflects trust and credibility.
+            The website showcases legal services, attorney profiles,
+            firm information, and contact details with easy navigation.
           </TypographyP>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Flow
+            Key Features
           </TypographyH3>
 
           <p className="font-mono mb-2">
-            1. Elegant homepage showcasing firm identity.<br />
-            2. Services section with detailed legal expertise.<br />
-            3. Attorney profiles and credibility sections.<br />
-            4. Case studies and client trust elements.<br />
-            5. Contact & consultation booking flow.<br />
+            1. Professional homepage showcasing the law firm.
+            <br />
+            2. Legal services and expertise sections.
+            <br />
+            3. Attorney profiles and firm information.
+            <br />
+            4. Contact and consultation inquiry sections.
+            <br />
+            5. Structured content for easy navigation.
+            <br />
+            6. Responsive design for desktop, tablet, and mobile devices.
           </p>
 
           <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
-          </TypographyH3>
-
-          <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>{index + 1}. {tech}</p>
-            ))}
-          </div>
-        </div>
-      );
-    },
-  },
-
-  // {
-  //   id: "rmc-ui",
-  //   type: "web",
-  //   category: "Designed a Corporate Website",
-  //   title: "RMC India",
-
-  //   live: "https://www.figma.com/",
-
-  //   src: "/assets/projects-screenshots/rmc/rmc.png",
-  //   screenshots: ["1.png", "2.png", "3.png"],
-
-  //   intigrationTechnologies: [
-  //     "Figma UI/UX Design",
-  //     "Corporate Website Design",
-  //     "Landing Page UI",
-  //     "Wireframing & Prototyping",
-  //     "Modern Grid Layout System",
-  //     "Responsive Design",
-  //     "Client Collaboration",
-  //   ],
-
-  //   skills: {
-  //     design: [
-  //       PROJECT_SKILLS.figma,
-  //       PROJECT_SKILLS.uiDesign,
-  //       PROJECT_SKILLS.uxResearch,
-  //       PROJECT_SKILLS.wireframing,
-  //       PROJECT_SKILLS.prototyping,
-  //       PROJECT_SKILLS.designSystems,
-  //     ],
-  //     backend: [],
-  //   },
-
-  //   video: "/assets/projects-screenshots/rmc/rmc.mp4",
-
-  //   get content() {
-  //     return (
-  //       <div>
-  //         <TypographyP className="font-mono">
-  //           RMC is a corporate website designed to present company services,
-  //           achievements, and business solutions in a structured and modern way.
-  //           The focus was on clarity, professionalism, and brand consistency.
-  //         </TypographyP>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Design Flow
-  //         </TypographyH3>
-
-  //         <p className="font-mono mb-2">
-  //           1. Clean homepage with strong brand identity.<br />
-  //           2. Services and offerings section.<br />
-  //           3. About company and achievements.<br />
-  //           4. Client testimonials and trust indicators.<br />
-  //           5. Contact and inquiry sections.<br />
-  //         </p>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Design Tools & Technologies
-  //         </TypographyH3>
-
-  //         <div className="font-mono mb-2">
-  //           {this.intigrationTechnologies?.map((tech, index) => (
-  //             <p key={index}>{index + 1}. {tech}</p>
-  //           ))}
-  //         </div>
-  //       </div>
-  //     );
-  //   },
-  // },
-  {
-    id: "rmc-green-ui",
-    type: "web",
-    category: "Designed a Sustainable Website",
-    title: "RMC Green ",
-
-    live: "https://green.rmcindia.in/",
-
-    src: "/assets/projects-screenshots/rmcgreen/rmcgreen.png",
-    screenshots: ["1.png", "2.png", "3.png"],
-
-    intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Eco-Friendly Theme Design",
-      "Green Branding UI",
-      "Wireframing & Prototyping",
-      "Sustainable Design Approach",
-      "Responsive Layout Design",
-      "User-Centric Design",
-    ],
-
-    skills: {
-      design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
-      ],
-      backend: [],
-    },
-
-    video: "/assets/projects-screenshots/rmcgreen/rmcgreen.mp4",
-
-    get content() {
-      return (
-        <div>
-          <TypographyP className="font-mono">
-            RMC Green is a sustainability-focused website designed with a modern
-            eco-friendly approach. The UI emphasizes green branding, clean layouts,
-            and a smooth user experience aligned with environmental values.
-          </TypographyP>
-
-          <TypographyH3 className="my-4 mt-8">
-            Design Flow
-          </TypographyH3>
-
-          <p className="font-mono mb-2">
-            1. Nature-inspired homepage design.<br />
-            2. Sustainable services showcase.<br />
-            3. Informational sections about eco practices.<br />
-            4. Clean and minimal UI for readability.<br />
-            5. Contact and engagement flow.<br />
-          </p>
-
-          <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
-          </TypographyH3>
-
-          <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>{index + 1}. {tech}</p>
-            ))}
-          </div>
-        </div>
-      );
-    },
-  },
-  {
-    id: "GroceryApp",
-    type: "mobile",
-    category: "Designed an app for Tier 1 & Tier 2 cities",
-    title: "GroceryApp",
-    live: "https://www.figma.com/design/cfab8uzqs6B6aqvNNf34uA/Grocery-app?node-id=6006-3009",
-    src: "/assets/projects-screenshots/GroceryApp/App.png",
-    screenshots: ["1.png", "2.png", "3.png"],
-
-    intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Wireframing & Prototyping",
-      "Design Systems & Components",
-      "User Flow & Journey Mapping",
-      "Interactive Prototypes (Figma)",
-      "Collaboration with Developers & Stakeholders",
-    ],
-
-    skills: {
-      design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
-      ],
-      backend: [],
-    },
-
-    video: "/assets/projects-screenshots/GroceryApp/App.mp4",
-
-    get content() {
-      return (
-        <div>
-          <TypographyP className="font-mono">
-            Fabrico is a laundry service mobile application designed for users in
-            Tier 1 and Tier 2 cities. The app provides a seamless experience for
-            booking laundry services, tracking orders, and ensuring timely delivery.
-          </TypographyP>
-
-          <TypographyH3 className="my-4 mt-8">
-            Design Flow
-          </TypographyH3>
-
-          <p className="font-mono mb-2">
-            1. User onboarding with simple and intuitive screens.
-            <br />
-            2. Browse laundry services and select required options.
-            <br />
-            3. Schedule pickup and delivery slots.
-            <br />
-            4. Real-time order tracking and status updates.
-            <br />
-            5. Smooth checkout and confirmation flow.
-          </p>
-
-          <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
+            Technologies & Implementation
           </TypographyH3>
 
           <div className="font-mono mb-2">
@@ -1198,472 +1179,13 @@ const projects: Project[] = [
               </p>
             ))}
           </div>
-        </div>
-      );
-    },
-  },
-  {
-    id: "Fabrico-Laundry-App",
-    type: "mobile",
-    category: "Designed an app for Tier 1 & Tier 2 cities",
-    title: "FabricoLaundryApp",
-    live: "https://www.figma.com/design/Pn5FAQwvqHwzYQTnOXTWDG/Laundry-app?node-id=0-1&p=f",
-    src: "/assets/projects-screenshots/fabrico/fabrico.png",
-    screenshots: ["1.png", "2.png", "3.png"],
 
-    intigrationTechnologies: [
-      "Figma UI/UX Design",
-      "Wireframing & Prototyping",
-      "Design Systems & Components",
-      "User Flow & Journey Mapping",
-      "Interactive Prototypes (Figma)",
-      "Collaboration with Developers & Stakeholders",
-    ],
-
-    skills: {
-      design: [
-        PROJECT_SKILLS.figma,
-        PROJECT_SKILLS.uiDesign,
-        PROJECT_SKILLS.uxResearch,
-        PROJECT_SKILLS.wireframing,
-        PROJECT_SKILLS.prototyping,
-        PROJECT_SKILLS.designSystems,
-      ],
-      backend: [],
-    },
-
-    video: "/assets/projects-screenshots/fabrico/fabrico.mp4",
-
-    get content() {
-      return (
-        <div>
-          <TypographyP className="font-mono">
-            Fabrico is a laundry service mobile application designed for users in
-            Tier 1 and Tier 2 cities. The app provides a seamless experience for
-            booking laundry services, tracking orders, and ensuring timely delivery.
-          </TypographyP>
-
-          <TypographyH3 className="my-4 mt-8">
-            Design Flow
-          </TypographyH3>
-
-          <p className="font-mono mb-2">
-            1. User onboarding with simple and intuitive screens.
-            <br />
-            2. Browse laundry services and select required options.
-            <br />
-            3. Schedule pickup and delivery slots.
-            <br />
-            4. Real-time order tracking and status updates.
-            <br />
-            5. Smooth checkout and confirmation flow.
-          </p>
-
-          <TypographyH3 className="my-4 mt-8">
-            Design Tools & Technologies
-          </TypographyH3>
-
-          <div className="font-mono mb-2">
-            {this.intigrationTechnologies?.map((tech, index) => (
-              <p key={index}>
-                {index + 1}. {tech}
-              </p>
-            ))}
-          </div>
+          <ProjectsLinks live={this.live} />
         </div>
       );
     },
   },
 
-  // +Club Automation App
-  // {
-  //   // 01. AI Docker file optimizer project
-  //   id: "elpico",
-  //   category: "Club Automation App",
-  //   title: "ElPico Social",
-  //   src: "/assets/projects-screenshots/elpico/elpico.jpeg",
-  //   screenshots: ["1.png", "2.png", "3.png"],
-  //   intigrationTechnologies: [
-  //     "React Native Map Integration",
-  //     "Stripe Payment Gateway",
-  //     "Coinbase Crypto Payment Gateway",
-  //     "RTK API Integration",
-  //     "Google Maps API Integration",
-  //     "React Native Firebase Notifications",
-  //     "React Native Firebase Messaging",
-  //     "FaceID and TouchID Authentication",
-  //   ],
 
-  //   skills: {
-  //     design: [
-  //       PROJECT_SKILLS.ts,
-  //       PROJECT_SKILLS.reactNative,
-  //       PROJECT_SKILLS.firebase,
-  //       PROJECT_SKILLS.redux,
-  //       PROJECT_SKILLS.mapIntegration,
-  //       PROJECT_SKILLS.stripe,
-  //       PROJECT_SKILLS.coinbase,
-  //       PROJECT_SKILLS.rtk,
-  //     ],
-  //     backend: [],
-  //   },
-  //   video: "/assets/projects-screenshots/elpico/elpico.mp4",
-  //   // playStore: "https://play.google.com/store/apps/details?id=com.supraa",
-  //   // appStore: "https://apps.apple.com/in/app/supraa/id6743932127",
-  //   apkDownload:
-  //     "https://www.dropbox.com/scl/fi/uxqj90fnwvu6fgafx9hsg/Elpico.apk?rlkey=14juza0qcjjrcxnafsam02cln&st=veo2ueof&dl=0",
-
-  //   get content() {
-  //     return (
-  //       <div>
-  //         <TypographyP className="font-mono ">
-  //           ElPico Social is a club automation app that allows members to book
-  //           space slots, event tickets, and services from the club.
-  //           <br />
-  //         </TypographyP>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           App Architecture Flow
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The app architecture flow is as follows:
-  //           <br />
-  //           1. Only Club Members can login and signup using member ID and
-  //           password.
-  //           <br />
-  //           2. Member can book space slots eg. Conference Room, Meeting Room,
-  //           Private Room, etc.
-  //           <br />
-  //           3. Member can book event tickets for the events.
-  //           <br />
-  //           4. Member can book services from the club eg. Catering, Audio
-  //           Visual, etc.
-  //           <br />
-  //           5. Member can pay Payment using 3 methods Stripe, Coinbase, and Pay
-  //           later.
-  //           <br />
-  //         </p>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Intigration Technologies
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The intigration technologies are as follows:
-  //           <br />
-  //           {this.intigrationTechnologies?.map((tech, index) => (
-  //             <p key={index} className="font-mono mb-2">
-  //               {index + 1}. {tech}
-  //             </p>
-  //           ))}
-  //         </p>
-
-  //         <ProjectsLinks
-  //           playStore={this.playStore}
-  //           appStore={this.appStore}
-  //           apkDownload={this.apkDownload}
-  //         />
-  //         {/* <SlideShow
-  //           images={[{ image : `${BASE_PATH}/aidockerfileoptimizer/1.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/2.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/3.png` , title : "AI Dockerfile Optimizer" },
-  //           ]}
-  //         /> */}
-  //       </div>
-  //     );
-  //   },
-  // },
-
-  // // +Social Media App
-  // {
-  //   // 01. AI Docker file optimizer project
-  //   id: "myflama",
-  //   category: "Social Media App",
-  //   title: "MyFlama",
-  //   src: "/assets/projects-screenshots/myflama/myFlama.jpeg",
-  //   screenshots: ["1.png", "2.png", "3.png"],
-  //   intigrationTechnologies: [
-  //     "React Native Map Integration",
-  //     "Ads Integration",
-  //     "RTK API Integration",
-  //     "Google Maps API Integration",
-  //     "React Native Firebase Notifications",
-  //     "React Native Firebase Messaging",
-  //     "Google Auth Integration",
-  //   ],
-
-  //   skills: {
-  //     frontend: [
-  //       PROJECT_SKILLS.ts,
-  //       PROJECT_SKILLS.reactNative,
-  //       PROJECT_SKILLS.firebase,
-  //       PROJECT_SKILLS.redux,
-  //       PROJECT_SKILLS.mapIntegration,
-  //       PROJECT_SKILLS.ads,
-  //       PROJECT_SKILLS.rtk,
-  //     ],
-  //     backend: [],
-  //   },
-  //   video: "/assets/projects-screenshots/myflama/MyFlama.mp4",
-  //   // playStore: "https://play.google.com/store/apps/details?id=com.supraa",
-  //   // appStore: "https://apps.apple.com/in/app/supraa/id6743932127",
-  //   apkDownload:
-  //     "https://www.dropbox.com/scl/fi/odx7cl2effd51qjlks2h7/MyFlama.apk?rlkey=lybny6zj36baodn8z5g6fiyyh&st=5axgeq64&dl=0",
-
-  //   get content() {
-  //     return (
-  //       <div>
-  //         <TypographyP className="font-mono ">
-  //           MyFlama is a social media app that allows users to share their
-  //           posts, short videos, and comments with their friends and family.
-  //           <br />
-  //         </TypographyP>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           App Architecture Flow
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The app architecture flow is as follows:
-  //           <br />
-  //           1. User can login and signup using email and password.
-  //           <br />
-  //           2. User can view the list of posts , short videos and comments.
-  //           <br />
-  //           3. User can like and comment on the posts and short videos.
-  //           <br />
-  //           4. User can share the posts and short videos on social media.
-  //           <br />
-  //           5. User Can follow and unfollow the users.
-  //           <br />
-  //           6. User can view the list of users and their posts.
-  //           <br />
-  //           7. Users can chat with each other and share the posts and short
-  //           videos.
-  //           <br />
-  //           8. user can see live location of the users.
-  //         </p>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Intigration Technologies
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The intigration technologies are as follows:
-  //           <br />
-  //           {this.intigrationTechnologies?.map((tech, index) => (
-  //             <p key={index} className="font-mono mb-2">
-  //               {index + 1}. {tech}
-  //             </p>
-  //           ))}
-  //         </p>
-
-  //         <ProjectsLinks
-  //           playStore={this.playStore}
-  //           appStore={this.appStore}
-  //           apkDownload={this.apkDownload}
-  //         />
-  //         {/* <SlideShow
-  //           images={[{ image : `${BASE_PATH}/aidockerfileoptimizer/1.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/2.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/3.png` , title : "AI Dockerfile Optimizer" },
-  //           ]}
-  //         /> */}
-  //       </div>
-  //     );
-  //   },
-  // },
-
-  // // 01. BigValue Traveler project
-  // {
-  //   id: "bigValue",
-  //   category: "Travel and Tourism App",
-  //   title: "BigValue Travels",
-  //   src: "/assets/projects-screenshots/bigvalue/bigValue.jpeg",
-  //   screenshots: ["1.png", "2.png", "3.png"],
-  //   intigrationTechnologies: [
-  //     "Localization (English, Spanish, Arabic) translation integration",
-  //     "Thromolex and Riya API Integration for hotel and flight data",
-  //     "In-App Live Currency Converter (USD, EUR, GBP, INR)",
-  //     "Razorpay , Paypal , Cashfree Payment Gateway Integration",
-  //     "React Native Firebase Notifications",
-  //     "React Native Firebase Messaging",
-  //   ],
-
-  //   skills: {
-  //     frontend: [
-  //       PROJECT_SKILLS.ts,
-  //       PROJECT_SKILLS.reactNative,
-  //       PROJECT_SKILLS.razorpay,
-  //       PROJECT_SKILLS.redux,
-  //       PROJECT_SKILLS.paypal,
-  //       PROJECT_SKILLS.firebase,
-  //       PROJECT_SKILLS.rtk,
-  //     ],
-  //     backend: [],
-  //   },
-  //   video: "/assets/projects-screenshots/bigvalue/bigValue.mp4",
-  //   // playStore: "https://play.google.com/store/apps/details?id=com.supraa",
-  //   // appStore: "https://apps.apple.com/in/app/supraa/id6743932127",
-  //   apkDownload:
-  //     "https://www.dropbox.com/scl/fi/4701562yuvzelehetqf4f/BigValue.apk?rlkey=s7ctnix91nkjymjdgkx1mob0t&st=rhfa21sg&dl=0",
-
-  //   get content() {
-  //     return (
-  //       <div>
-  //         <TypographyP className="font-mono ">
-  //           BigValue Travels is a travel and tourism app that allows users to
-  //           book flight tickets, hotel, car rental, and tour packages for their
-  //           trip.
-  //           <br />
-  //         </TypographyP>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           App Architecture Flow
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The app architecture flow is as follows:
-  //           <br />
-  //           1. User can login and signup using email and password.
-  //           <br />
-  //           2. User can book tree type flight tickets (One way, Round trip,
-  //           Multi-city).
-  //           <br />
-  //           3. User can Directly full trip Packages (Hotel + Flight + Car) or
-  //           (Flight + Hotel) for turist destinations.
-  //           <br />
-  //           4. User can view list of car and book car for the trip (SUV , Sedan
-  //           , Hatchback , etc.).
-  //           <br />
-  //           5. User can view list of hotels and book hotel for the trip (Hotel ,
-  //           Resort , etc.).
-  //           <br />
-  //           6. user can Payment uinsg Razorpay , Paypal , Cashfree Payment
-  //           Gateway.
-  //           <br />
-  //           7. User can view list of tour packages and book tour package for the
-  //           trip.
-  //         </p>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Intigration Technologies
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The intigration technologies are as follows:
-  //           <br />
-  //           {this.intigrationTechnologies?.map((tech, index) => (
-  //             <p key={index} className="font-mono mb-2">
-  //               {index + 1}. {tech}
-  //             </p>
-  //           ))}
-  //         </p>
-
-  //         <ProjectsLinks
-  //           playStore={this.playStore}
-  //           appStore={this.appStore}
-  //           apkDownload={this.apkDownload}
-  //         />
-  //         {/* <SlideShow
-  //           images={[{ image : `${BASE_PATH}/aidockerfileoptimizer/1.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/2.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/3.png` , title : "AI Dockerfile Optimizer" },
-  //           ]}
-  //         /> */}
-  //       </div>
-  //     );
-  //   },
-  // },
-
-  // // +E-commerce App
-  // {
-  //   // 01. BigValue Traveler project
-  //   id: "peclick",
-  //   category: "Agency Management App",
-  //   title: "Peclick Agency",
-  //   src: "/assets/projects-screenshots/peclicke/peclicke.jpeg",
-  //   screenshots: ["1.png", "2.png", "3.png"],
-  //   intigrationTechnologies: [
-  //     "RTK API Integration",
-  //     "React Native Firebase Notifications",
-  //     "React Native Firebase Messaging",
-  //   ],
-
-  //   skills: {
-  //     frontend: [
-  //       PROJECT_SKILLS.ts,
-  //       PROJECT_SKILLS.reactNative,
-  //       PROJECT_SKILLS.firebase,
-  //       PROJECT_SKILLS.redux,
-  //       PROJECT_SKILLS.rtk,
-  //     ],
-  //     backend: [],
-  //   },
-  //   video: "/assets/projects-screenshots/peclicke/peclicke.mp4",
-  //   playStore:
-  //     "https://play.google.com/store/apps/details?id=com.peclickagency",
-  //   // appStore: "https://apps.apple.com/in/app/supraa/id6743932127",
-  //   // apkDownload:
-  //   //   "https://play.google.com/store/apps/details?id=com.supraa.supraa",
-
-  //   get content() {
-  //     return (
-  //       <div>
-  //         <TypographyP className="font-mono ">
-  //           Peclick Agency is a agency management app that allows agency to
-  //           manage their orders , products , categories , brands , users ,
-  //           messages , notifications , reviews , ratings.
-  //           <br />
-  //         </TypographyP>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           App Architecture Flow
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The app architecture flow is as follows:
-  //           <br />
-  //           1. Agency can login using email and password.
-  //           <br />
-  //           2. on the home page agency can share statics total orders , total
-  //           revenue , total products , total categories , total brands , total
-  //           users , total messages , total notifications , total reviews , total
-  //           ratings , total products , total categories , total brands , total
-  //           users , total messages , total notifications , total reviews , total
-  //           ratings.
-  //           <br />
-  //           3. Agency can view list of orders , products , categories , brands ,
-  //           users , messages , notifications , reviews , ratings.
-  //           <br />
-  //           4. Agency can view list report of orders , products , categories ,
-  //           brands , users , messages , notifications , reviews , ratings.
-  //           <br />
-  //           5. Agency can Details of Seller and Outlet.
-  //           <br />
-  //         </p>
-
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Intigration Technologies
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           The intigration technologies are as follows:
-  //           <br />
-  //           {this.intigrationTechnologies?.map((tech, index) => (
-  //             <p key={index} className="font-mono mb-2">
-  //               {index + 1}. {tech}
-  //             </p>
-  //           ))}
-  //         </p>
-
-  //         <ProjectsLinks
-  //           playStore={this.playStore}
-  //           appStore={this.appStore}
-  //           apkDownload={this.apkDownload}
-  //         />
-  //         {/* <SlideShow
-  //           images={[{ image : `${BASE_PATH}/aidockerfileoptimizer/1.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/2.png` , title : "AI Dockerfile Optimizer" },
-  //             { image : `${BASE_PATH}/aidockerfileoptimizer/3.png` , title : "AI Dockerfile Optimizer" },
-  //           ]}
-  //         /> */}
-  //       </div>
-  //     );
-  //   },
-  // },
 ];
 export default projects;

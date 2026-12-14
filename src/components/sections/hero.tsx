@@ -64,7 +64,7 @@ const HeroSection = () => {
                       side="top"
                       className="dark:bg-white dark:text-black"
                     >
-                      Laksh Jain is a UI / UX Designer with creatiive designing skills.
+                      Jahanvi Soni is a Creative Frontend Developer | Building Modern & Responsive Web Experiences .
                     </TooltipContent>
                   </Tooltip>
                 </BlurIn>
@@ -76,13 +76,13 @@ const HeroSection = () => {
                       "cursor-default font-display sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
                     )}
                   >
-                    UI / UX Designer
+                    Frontend Developer
                   </p>
                 </BlurIn>
               </div>
               <div className="mt-8 md:ml-2 flex flex-col gap-3">
                 <Link
-                  href="/assets/Laksh-Resume.pdf"
+                  href="/assets/Jahanvi_Soni-Resume.pdf"
                   target="_blank"
                   className="flex-1"
                 >
@@ -133,7 +133,7 @@ const HeroSection = () => {
           )}
         </div>
         <div className="grid col-span-1 md:block hidden">
-          <img src="/assets/hero-bg-1.svg" alt="hero" className="w-[80%] h-[80%] object-contain mt-20" />
+          <img src="/assets/hero-bg.svg" alt="hero" className="w-[80%] h-[80%] object-contain mt-20" />
         </div>
       </div>
       <div className="absolute bottom-10 left-[50%] translate-x-[-50%]">

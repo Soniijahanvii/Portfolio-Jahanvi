@@ -45,26 +45,26 @@ import { background } from "@/components/header/anim";
 const CONTACT_LINKS = [
   {
     name: "Email",
-    content: "jainlaksh0507@gmail.com",
-    href: "mailto:jainlaksh0507@gmail.com",
+    content: "jahanvisoni72@gmail.com",
+    href: "mailto:jahanvisoni72@gmail.com",
     icon: <FaEnvelope height={"50px"} />,
   },
   {
     name: "Phone",
-    content: "9116346066",
-    href: "tel:9116346066",
+    content: "9522252147",
+    href: "tel:9522252147",
     icon: <FaPhone height={"50px"} />,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/laksh0507/",
-    content: "/Laksh0507",
+    href: "https://www.linkedin.com/in/jahanvi-soni-4135a9216/",
+    content: "/Jahanvi.com",
     icon: <FaLinkedin height={"50px"} />,
   },
   {
     name: "GitHub",
-    href: "https://github.com/jainlaksh0507-code",
-    content: "/jainlaksh0507-code",
+    href: "https://github.com/Soniijahanvii",
+    content: "/jahanvi-code",
     icon: <FaGithub height={"50px"} />,
   },
 ];
@@ -115,15 +115,15 @@ function Page() {
                 <img
                   className="rounded-full  object-cover object-top p-3 md:p-4 lg:p-6 xl:p-10 w-[100%] sm:w-[100%] md:w-[100%] lg:w-full max-w-[100%] aspect-square bg-zinc-800"
                   alt="me"
-                  src="/assets/laksh-1.jpeg"
+                  src="/assets/jj.jpg"
                 />
               </div>
               <div className="flex flex-col gap-2 md:gap-3 lg:items-center ml-4 sm:ml-6 md:ml-8 lg:ml-0">
                 <p className="text-center text-lg md:text-xl lg:text-2xl font-medium">
-                  Laksh Jain
+                  Jahanvi Soni
                 </p>
                 <div className="text-xs md:text-sm bg-zinc-700 w-fit px-2 md:px-3 py-1 rounded-full">
-                  UI & UX Designer
+                  Frontend Developer
                 </div>
               </div>
             </div>
@@ -187,9 +187,7 @@ function Page() {
               About me
             </h1>
             <p className="mb-8 md:mb-10 lg:mb-12 text-roboto text-sm md:text-base leading-relaxed">
-              Highly motivated UI/UX Designer focused on crafting intuitive, visually appealing and user-centric digital experiences.
-              Skilled in transforming ideas into functional designs through research, wireframing and prototyping, while continuously
-              striving for usability, consistency and innovation.
+              Frontend Developer with a passion for creating modern, responsive, and user-friendly web experiences. Skilled in React.js, JavaScript, Tailwind CSS, and WordPress, she combines creative thinking with technical expertise to build engaging and functional websites.
             </p>
 
             <h1 className="text-2xl md:text-3xl lg:text-4xl mb-6 md:mb-8 lg:mb-10 font-bold">

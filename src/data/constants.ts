@@ -1,33 +1,29 @@
 // thoda zada ts ho gya idhar
+
 export enum SkillNames {
-  GIT = "git",
   HTML = "html",
   CSS = "css",
-  // JS = "js",
-  // TS = "ts",
-  // REACT = "react",
-  // NODEJS = "nodejs",
-  // EXPRESS = "express",
-  // MONGODB = "mongodb",
+  JS = "js",
+  TS = "ts",
+  REACT = "react",
+  NEXTJS = "nextjs",
+  ANGULAR = "angular",
+  TAILWIND = "tailwind",
+  BOOTSTRAP = "bootstrap",
+  REDUX = "redux",
+  CONTEXT_API = "context_api",
+  RECOIL = "recoil",
+  REST_API = "rest_api",
+  AXIOS = "axios",
+  GIT = "git",
   GITHUB = "github",
-  // FIREBASE = "firebase",
-  // React Native Skills
-  // REACT_NATIVE = "react_native",
-  // EXPO = "expo",
-  // ANDROID = "android",
-  // IOS = "ios",
-  // REACT_NAVIGATION = "react_navigation",
-  // ASYNC_STORAGE = "async_storage",
-  // REDUX = "redux",
-  // MOBX = "mobx",
-  // STYLED_COMPONENTS = "styled_components",
-  // NATIVE_BASE = "native_base",
-  // ANDROID_STUDIO = "android_studio",
-  // XCODE = "xcode",
-  FIGMA = "figma",
-  CANVA = "canva",
-  ADOBE = "adobe",
+  WORDPRESS = "wordpress",
+  DOCKER = "docker",
+  VITE = "vite",
+  MYSQL = "mysql",
 }
+
+
 export type Skill = {
   id: number;
   name: string;
@@ -38,233 +34,187 @@ export type Skill = {
 };
 
 export const SKILLS: Record<SkillNames, Skill> = {
-  [SkillNames.FIGMA]: {
-  id: 50,
-  name: "figma",
-  label: "Figma",
-  shortDescription: "designing clean UI/UX like a pro 🎨✨",
-  color: "#a259ff",
-  icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
-},
-
-[SkillNames.CANVA]: {
-  id: 51,
-  name: "canva",
-  label: "Canva",
-  shortDescription: "quick designs that still look fire 🔥",
-  color: "#00c4cc",
-  icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg",
-},
-
-[SkillNames.ADOBE]: {
-  id: 52,
-  name: "adobe",
-  label: "Adobe",
-  shortDescription: "creative tools for next-level design 🚀",
-  color: "#ff0000",
-  icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg",
-},
-  // React Native Skills
-  // [SkillNames.REACT_NATIVE]: {
-  //   id: 25,
-  //   name: "react_native",
-  //   label: "React Native",
-  //   shortDescription:
-  //     "write once, deploy everywhere, and it actually works! 📱⚡",
-  //   color: "#61dafb",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-  // },
-  // [SkillNames.EXPO]: {
-  //   id: 26,
-  //   name: "expo",
-  //   label: "Expo",
-  //   shortDescription: "React Native but make it EZ mode, no cap! 🎯📲",
-  //   color: "#000020",
-  //   icon: "https://static.cdnlogo.com/logos/e/72/expo-go-app.svg",
-  // },
-  // [SkillNames.ANDROID]: {
-  //   id: 27,
-  //   name: "android",
-  //   label: "Android",
-  //   shortDescription: "green robot army dominating the mobile world! 🤖💚",
-  //   color: "#3ddc84",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg",
-  // },
-  // [SkillNames.IOS]: {
-  //   id: 28,
-  //   name: "ios",
-  //   label: "iOS",
-  //   shortDescription: "the bougie cousin of mobile platforms, periodt! 🍎✨",
-  //   color: "#000000",
-  //   icon: "https://static.cdnlogo.com/logos/a/19/apple.svg",
-  // },
-  // [SkillNames.ANDROID_STUDIO]: {
-  //   id: 35,
-  //   name: "android_studio",
-  //   label: "Android Studio",
-  //   shortDescription: "the IDE that eats RAM like it's a free buffet! 🍽️💾",
-  //   color: "#3ddc84",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg",
-  // },
-  // [SkillNames.XCODE]: {
-  //   id: 36,
-  //   name: "xcode",
-  //   label: "Xcode",
-  //   shortDescription:
-  //     "Apple's gift to developers... when it's not crashing! 🍎💻",
-  //   color: "#147efb",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg",
-  // },
-
-  // [SkillNames.REACT_NAVIGATION]: {
-  //   id: 29,
-  //   name: "react_navigation",
-  //   label: "React Navigation",
-  //   shortDescription: "routing in RN that doesn't make you cry! 🗺️🎉",
-  //   color: "#6c47ff",
-  //   icon: "https://reactnavigation.org/img/spiro.svg",
-  // },
-  // [SkillNames.ASYNC_STORAGE]: {
-  //   id: 30,
-  //   name: "async_storage",
-  //   label: "AsyncStorage",
-  //   shortDescription: "local storage but make it mobile, bestie! 💾📱",
-  //   color: "#61dafb",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-  // },
-  // [SkillNames.REDUX]: {
-  //   id: 31,
-  //   name: "redux",
-  //   label: "Redux",
-  //   shortDescription:
-  //     "state management that's got more drama than reality TV! 🎭🔄",
-  //   color: "#764abc",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
-  // },
-
-  // [SkillNames.STYLED_COMPONENTS]: {
-  //   id: 34,
-  //   name: "rtk_query",
-  //   label: " RTK Query",
-  //   shortDescription: "component library that's got that clean aesthetic! 🧱✨",
-  //   color: "#00d4aa",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
-  // },
-
-  // [SkillNames.FIREBASE]: {
-  //   id: 17,
-  //   name: "firebase",
-  //   label: "Firebase",
-  //   shortDescription:
-  //     "your app's ultimate wingman, but watch out, vendor lock-in vibes! 🔥👌",
-  //   color: "#ffca28",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg",
-  // },
-
-  // [SkillNames.NATIVE_BASE]: {
-  //   id: 34,
-  //   name: "add_mob",
-  //   label: " Add Mob",
-  //   shortDescription: "component library that's got that clean aesthetic! 🧱✨",
-  //   color: "#00d4aa",
-  //   icon: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/google-admob.svg",
-  // },
-
-  // [SkillNames.MOBX]: {
-  //   id: 36,
-  //   name: "oauth",
-  //   label: " OAuth",
-  //   shortDescription: "component library that's got that clean aesthetic! 🧱✨",
-  //   color: "#00d4aa",
-  //   icon: "https://cdn.tutsplus.com/mobile/uploads/2013/09/Google-OAuth@2x.png",
-  // },
-
-  [SkillNames.GIT]: {
-    id: 13,
-    name: "git",
-    label: "Git",
-    shortDescription: "the code's personal bodyguard, no cap! 🕵️‍♂️🔄",
-    color: "#f1502f",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-  },
-  [SkillNames.GITHUB]: {
-    id: 14,
-    name: "github",
-    label: "GitHub",
-    shortDescription: "sliding into those pull requests, IYKYK! 🐙",
-    color: "#000000",
-    icon: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/github-light.svg",
-  },
-
-  // [SkillNames.JS]: {
-  //   id: 1,
-  //   name: "js",
-  //   label: "JavaScript",
-  //   shortDescription: "yeeting code into the DOM since '95, no cap! 💯🚀",
-  //   color: "#f0db4f",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-  // },
-  // [SkillNames.TS]: {
-  //   id: 2,
-  //   name: "ts",
-  //   label: "TypeScript",
-  //   shortDescription:
-  //     "JavaScript's overachieving cousin who's always flexing 💯🔒",
-  //   color: "#007acc",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
-  // },
   [SkillNames.HTML]: {
-    id: 3,
+    id: 1,
     name: "html",
-    label: "HTML",
-    shortDescription: "the internet's granddad,  still bussin' fr fr! 💀🔥",
+    label: "HTML5",
+    shortDescription: "Building structured and semantic web pages.",
     color: "#e34c26",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
   },
+
   [SkillNames.CSS]: {
-    id: 4,
+    id: 2,
     name: "css",
-    label: "CSS",
-    shortDescription: "styling with the ultimate drip, no cap 💁‍♂️🔥",
-    color: "#563d7c",
+    label: "CSS3",
+    shortDescription: "Creating responsive and beautiful interfaces.",
+    color: "#1572b6",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
   },
-//   [SkillNames.REACT]: {
-//     id: 5,
-//     name: "react",
-//     label: "React",
-//     shortDescription: `"use using" 
-// using use = useUsing("use")`,
-//     color: "#61dafb",
-//     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-//   },
 
-  // [SkillNames.NODEJS]: {
-  //   id: 9,
-  //   name: "nodejs",
-  //   label: "Node.js",
-  //   shortDescription: "JavaScript said 'sike, I'm backend now', deadass! 🔙🔚",
-  //   color: "#6cc24a",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
-  // },
-  // [SkillNames.EXPRESS]: {
-  //   id: 10,
-  //   name: "express",
-  //   label: "Express",
-  //   shortDescription: "middlewares go dummy hard, no cap! 🚂💨",
-  //   color: "#fff",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
-  // },
+  [SkillNames.JS]: {
+    id: 3,
+    name: "js",
+    label: "JavaScript",
+    shortDescription: "Making web applications interactive and dynamic.",
+    color: "#f7df1e",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+  },
 
-  // [SkillNames.MONGODB]: {
-  //   id: 12,
-  //   name: "mongodb",
-  //   label: "MongoDB",
-  //   shortDescription: "flexin' with that NoSQL drip, respectfully! 💪🍃",
-  //   color: "#336791",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
-  // },
+  [SkillNames.TS]: {
+    id: 4,
+    name: "ts",
+    label: "TypeScript",
+    shortDescription: "Writing scalable and type-safe JavaScript code.",
+    color: "#3178c6",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+  },
+
+  [SkillNames.REACT]: {
+    id: 5,
+    name: "react",
+    label: "React.js",
+    shortDescription: "Building reusable and dynamic UI components.",
+    color: "#61dafb",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+  },
+
+  [SkillNames.NEXTJS]: {
+    id: 6,
+    name: "nextjs",
+    label: "Next.js",
+    shortDescription: "Developing fast and SEO-friendly web applications.",
+    color: "#000000",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+  },
+
+  [SkillNames.ANGULAR]: {
+    id: 7,
+    name: "angular",
+    label: "Angular",
+    shortDescription: "Developing structured and scalable web applications.",
+    color: "#dd0031",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg",
+  },
+
+  [SkillNames.TAILWIND]: {
+    id: 8,
+    name: "tailwind",
+    label: "Tailwind CSS",
+    shortDescription: "Creating modern responsive UIs with utility-first CSS.",
+    color: "#06b6d4",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
+  },
+
+  [SkillNames.BOOTSTRAP]: {
+    id: 9,
+    name: "bootstrap",
+    label: "Bootstrap",
+    shortDescription: "Building responsive layouts with ready-to-use components.",
+    color: "#7952b3",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg",
+  },
+
+  [SkillNames.REDUX]: {
+    id: 10,
+    name: "redux",
+    label: "Redux",
+    shortDescription: "Managing application state efficiently.",
+    color: "#764abc",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
+  },
+
+  [SkillNames.CONTEXT_API]: {
+    id: 11,
+    name: "context_api",
+    label: "Context API",
+    shortDescription: "Sharing application state across React components.",
+    color: "#61dafb",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+  },
+
+  [SkillNames.RECOIL]: {
+    id: 12,
+    name: "recoil",
+    label: "Recoil",
+    shortDescription: "Managing shared state in React applications.",
+    color: "#3578e5",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+  },
+
+  [SkillNames.REST_API]: {
+    id: 13,
+    name: "rest_api",
+    label: "REST APIs",
+    shortDescription: "Integrating frontend applications with backend services.",
+    color: "#009688",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+  },
+
+  [SkillNames.AXIOS]: {
+    id: 14,
+    name: "axios",
+    label: "Axios",
+    shortDescription: "Handling API requests and seamless data integration.",
+    color: "#671ddf",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/axios/axios-plain.svg",
+  },
+
+  [SkillNames.GIT]: {
+    id: 15,
+    name: "git",
+    label: "Git",
+    shortDescription: "Tracking code changes and managing development workflows.",
+    color: "#f1502f",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+  },
+
+  [SkillNames.GITHUB]: {
+    id: 16,
+    name: "github",
+    label: "GitHub",
+    shortDescription: "Collaborating on projects and managing code repositories.",
+    color: "#181717",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+  },
+
+  [SkillNames.WORDPRESS]: {
+    id: 17,
+    name: "wordpress",
+    label: "WordPress",
+    shortDescription: "Building and managing dynamic websites.",
+    color: "#21759b",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg",
+  },
+
+  [SkillNames.DOCKER]: {
+    id: 18,
+    name: "docker",
+    label: "Docker",
+    shortDescription: "Containerizing applications for consistent environments.",
+    color: "#2496ed",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+  },
+
+  [SkillNames.VITE]: {
+    id: 19,
+    name: "vite",
+    label: "Vite",
+    shortDescription: "Developing frontend applications with a fast build tool.",
+    color: "#646cff",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg",
+  },
+
+  [SkillNames.MYSQL]: {
+    id: 20,
+    name: "mysql",
+    label: "MySQL",
+    shortDescription: "Working with relational databases and SQL queries.",
+    color: "#4479a1",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+  },
 };
+
 
 export const themeDisclaimers = {
   light: [

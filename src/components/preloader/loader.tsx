@@ -38,14 +38,11 @@ export default function Index() {
     );
   }, [index]);
 
-  const initialPath = `M0 0 L${dimension.width} 0 L${dimension.width} ${
-    dimension.height
-  } Q${dimension.width / 2} ${dimension.height + 300} 0 ${
-    dimension.height
-  }  L0 0`;
-  const targetPath = `M0 0 L${dimension.width} 0 L${dimension.width} ${
-    dimension.height
-  } Q${dimension.width / 2} ${dimension.height} 0 ${dimension.height}  L0 0`;
+  const initialPath = `M0 0 L${dimension.width} 0 L${dimension.width} ${dimension.height
+    } Q${dimension.width / 2} ${dimension.height + 300} 0 ${dimension.height
+    }  L0 0`;
+  const targetPath = `M0 0 L${dimension.width} 0 L${dimension.width} ${dimension.height
+    } Q${dimension.width / 2} ${dimension.height} 0 ${dimension.height}  L0 0`;
 
   const curve = {
     initial: {
@@ -60,13 +57,13 @@ export default function Index() {
 
   const logoAnimation = {
     initial: { scale: 0.8, opacity: 0 },
-    animate: { 
-      scale: 1, 
+    animate: {
+      scale: 1,
       opacity: 1,
       transition: { duration: 0.6, ease: [0.6, 0, 0.2, 1] }
     },
-    exit: { 
-      scale: 0.9, 
+    exit: {
+      scale: 0.9,
       opacity: 0,
       transition: { duration: 0.4, ease: [0.6, 0, 0.2, 1] }
     }
@@ -74,7 +71,7 @@ export default function Index() {
 
   const progressAnimation = {
     initial: { width: 0 },
-    animate: { 
+    animate: {
       width: `${loadingPercent}%`,
       transition: { duration: 0.3, ease: [0.4, 0, 0.2, 1] }
     }
@@ -90,7 +87,7 @@ export default function Index() {
       {dimension.width > 0 && (
         <>
           <div className={styles.content}>
-            <motion.div 
+            <motion.div
               className={styles.logoContainer}
               variants={logoAnimation}
               initial="initial"
@@ -98,7 +95,7 @@ export default function Index() {
               exit="exit"
             >
               <Image
-                src="/assets/logo.png"
+                src="/assets/js.png"
                 alt="Logo"
                 width={120}
                 height={120}
@@ -106,32 +103,32 @@ export default function Index() {
                 priority
               />
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               className={styles.loadingContainer}
-              variants={opacity} 
-              initial="initial" 
+              variants={opacity}
+              initial="initial"
               animate="enter"
             >
               <div className={styles.percentageText}>
                 {(loadingPercent - (loadingPercent % 5)).toFixed(0)}%
               </div>
-              
+
               <div className={styles.progressBar}>
-                <motion.div 
+                <motion.div
                   className={styles.progressFill}
                   variants={progressAnimation}
                   initial="initial"
                   animate="animate"
                 />
               </div>
-              
+
               <div className={styles.loadingText}>
                 Loading your experience...
               </div>
             </motion.div>
           </div>
-          
+
           <svg>
             <motion.path
               variants={curve}
