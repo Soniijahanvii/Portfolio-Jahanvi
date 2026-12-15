@@ -1,0 +1,241 @@
+.playing {
+  overflow: hidden;
+}
+#introFilm {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: #f5efe9;
+  cursor: pointer;
+}
+#introFilm:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #491b22;
+  animation: veil 3.32s forwards;
+}
+@keyframes veil {
+  0%,
+  72% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.words,
+.signature {
+  position: absolute;
+  text-align: center;
+  font: 400 clamp(32px, 2.9vw, 64px) / 1.1 var(--font);
+  letter-spacing: -0.045em;
+}
+.words span {
+  display: inline-block;
+  opacity: 0;
+  animation: wordIn 0.44s 0.25s both;
+}
+.words span:nth-child(2) {
+  animation-delay: 0.43s;
+}
+.words span:nth-child(3) {
+  animation-delay: 0.61s;
+}
+.words {
+  animation: out 0.4s 1.2s both;
+}
+.signature {
+  white-space: pre-line;
+  font-size: clamp(42px, 3.5vw, 80px);
+  animation:
+    wordIn 0.55s 1.34s both,
+    out 0.8s 2.25s forwards;
+}
+@keyframes wordIn {
+  from {
+    transform: translateY(18px);
+    opacity: 0;
+    filter: blur(9px);
+  }
+  to {
+    transform: none;
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+@keyframes out {
+  to {
+    opacity: 0;
+    filter: blur(7px);
+    scale: 1.06;
+  }
+}
+#lens {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex: none;
+  position: relative;
+  overflow: visible;
+}
+#grid {
+  transition: transform 0.32s cubic-bezier(0.18, 0.68, 0.22, 1);
+}
+#grid button {
+  transition: opacity 0.35s;
+}
+#grid figure[data-theme="2"] {
+  background:
+    radial-gradient(ellipse at 24% 0, #f49180 0, transparent 49%),
+    linear-gradient(#f6e6dc, #e6d6cd);
+}
+#grid .phone {
+  box-shadow:
+    0 0 0 1.2cqw #ffffff80,
+    0 0 0 1.35cqw #fff9,
+    0 2cqw 5cqw #6a392526;
+  border-radius: 2cqw;
+}
+#grid .phone div span {
+  background: #fff;
+  box-shadow: 0 2px 6px #0001;
+}
+#grid .phone div span:after {
+  display: block;
+  content: "View details  ↗";
+  font-size: 0.72em;
+  margin-top: 0.7em;
+  color: #ad4831;
+}
+@media (min-width: 701px) {
+  #grid {
+    width: min(71vw, 99svh);
+    gap: min(3.6vw, 48px);
+  }
+  #filters button {
+    font-size: min(1.65vw, 2.55svh);
+  }
+  #work {
+    padding-top: 7svh;
+  }
+  #work h3 {
+    max-width: 17em;
+  }
+}
+@media (max-width: 700px) {
+}
+@media (prefers-reduced-motion: reduce) {
+  #introFilm {
+    display: none;
+  }
+}
+.playing .deck,
+.playing #heading,
+.playing header {
+  visibility: hidden;
+}
+.solo {
+  position: absolute;
+  animation: land 1.12s 2.23s cubic-bezier(0.24, 0.77, 0.26, 1) both;
+}
+.solo .face {
+  -webkit-box-reflect: unset;
+}
+.copy-mono {
+  font:
+    italic 16svh "Instrument Serif",
+    Georgia;
+  letter-spacing: -0.09em;
+  padding-right: 0.09em;
+}
+.copy-photo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  visibility: hidden;
+}
+@keyframes land {
+  0% {
+    opacity: 0;
+    transform: translate(32vw, -73svh) rotate(9deg) scale(0.92);
+  }
+  14% {
+    opacity: 1;
+  }
+  47% {
+    transform: translate(13vw, -7svh) rotate(4deg);
+  }
+  83% {
+    transform: translate(-0.5vw, 0.4svh) rotate(-0.6deg);
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+.arriving header {
+  animation: bar 0.48s both;
+}
+@keyframes bar {
+  from {
+    transform: translateY(-105%);
+  }
+}
+.arriving #heading i,
+.arriving #dots {
+  animation: wordIn 0.52s both;
+}
+.arriving h1 {
+  mask-image: linear-gradient(100deg, #000 43%, transparent 53%);
+  mask-size: 250% 100%;
+  animation: readIn 1.45s both;
+}
+@keyframes readIn {
+  from {
+    mask-position: 100% 0;
+  }
+  to {
+    mask-position: 0 0;
+  }
+}
+#stage[data-n="1"] {
+  background: #f5efe9;
+  color: #241b1c;
+}
+#skills {
+  position: absolute;
+  top: 27%;
+}
+#skills span {
+  width: 31%;
+  font-size: min(3svh, 6vw);
+  font-weight: 700;
+  box-shadow: 0 10px 16px #0006;
+  transition: translate 0.4s;
+}
+#skills span:nth-child(2) {
+  background: linear-gradient(135deg, #ff9285, #f35346);
+  z-index: 2;
+}
+#skills span:hover {
+  translate: 0 -10px;
+}
+.back i {
+  bottom: 32%;
+  font-size: min(2.2svh, 4vw);
+}
+.back:after {
+  background: none;
+  pointer-events: none;
+}
+.back {
+  background: #21191a;
+}
+.back b {
+  bottom: 6%;
+}

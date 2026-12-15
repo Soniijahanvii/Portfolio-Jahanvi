@@ -1,0 +1,76 @@
+{
+  "summary": "Results-driven Frontend Developer with 1+ year of professional experience delivering responsive, high-performance web applications. Proficient in React.js, Next.js, Angular, JavaScript (ES6+), and Tailwind CSS. Proven ability to translate Figma designs into pixel-perfect, reusable components, integrate REST APIs, and improve application performance in Agile cross-functional teams.",
+  "skills": [
+    [
+      "Core Languages & Markup",
+      "JavaScript (ES6+), HTML5, CSS3, C++, SQL (MySQL)"
+    ],
+    [
+      "Frameworks & Libraries",
+      "React.js, Next.js, Angular, Node.js, Redux, Context API, Recoil"
+    ],
+    [
+      "Styling & UI",
+      "Tailwind CSS, Bootstrap, Responsive Design, Mobile-First, Pixel-Perfect UI"
+    ],
+    [
+      "API & State",
+      "REST APIs, Axios, JSON, Component-Based Architecture"
+    ],
+    [
+      "Tools & DevOps",
+      "Git, GitHub, VS Code, Vite, npm, Docker, WordPress"
+    ]
+  ],
+  "experience": [
+    {
+      "title": "Frontend Developer – Sirican Solutions Pvt. Ltd.",
+      "date": "Feb 2025 – Present",
+      "stack": "React.js · Next.js · JavaScript (ES6+) · Tailwind CSS · WordPress · Git · REST APIs",
+      "points": [
+        "Delivered web development for 5+ production-grade, responsive applications using React.js, Next.js, and Tailwind CSS, reducing average page load time by 30% through code-splitting and lazy loading.",
+        "Architected reusable component libraries adopted across 3 client projects, cutting UI development time by ~40% and ensuring consistent cross-browser compatibility.",
+        "Collaborated with UI/UX designers to translate Figma designs into pixel-perfect interfaces, providing project coordination to ensure design-to-code alignment and reducing revision cycles by 25%.",
+        "Integrated 10+ REST APIs using Axios to facilitate seamless data integration from backend sources, improving data rendering performance and eliminating UI state inconsistencies.",
+        "Executed comprehensive application testing protocols, proactively troubleshooting complex technical issues to verify feature functionality and ensure high-quality, bug-free performance.",
+        "Developed and documented technical data integration workflows, ensuring accurate synchronization between frontend components and backend services for high-performance web applications.",
+        "Resolved critical production bugs and performance bottlenecks through systematic troubleshooting of frontend state management and API integration workflows.",
+        "Led project coordination efforts for client feature releases, acting as a bridge between technical requirements and stakeholder expectations to ensure timely project delivery."
+      ]
+    },
+    {
+      "title": "Frontend Development Intern – Codensious",
+      "date": "Aug 2024 – Nov 2024",
+      "stack": "React.js · JavaScript · HTML5 · CSS3 · Tailwind CSS · Git",
+      "points": [
+        "Built 3+ responsive, interactive UI modules using React.js, JavaScript, and Tailwind CSS, while conducting rigorous application testing to ensure cross-browser stability and production-ready performance.",
+        "Improved mobile responsiveness scores by 20% and reduced CSS bundle size by refactoring legacy stylesheets to utility-first Tailwind classes.",
+        "Followed Agile sprints and Git workflows, fostering cross-functional collaboration to consistently deliver features on schedule across a team of 5 engineers.",
+        "Facilitated active collaboration with backend and design teams to align web development efforts with project goals and technical specifications.",
+        "Developed and executed automated application testing suites for critical UI components, identifying and resolving functional defects to ensure 99.9% feature reliability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "DFurn — Commercial Furniture E-Commerce Website",
+      "date": "Duration: 2 months",
+      "stack": "Angular · Node.js · HTML5 · CSS3 · REST APIs",
+      "points": [
+        "Designed and developed the complete frontend of a responsive commercial furniture website using Angular with Node.js, following a mobile-first approach and achieving a 98/100 Lighthouse mobile score.",
+        "Connected the frontend to backend REST APIs to fetch and display product data dynamically, with cross-browser compatibility across Chrome, Firefox, and Safari.",
+        "Implemented dynamic product filtering and reusable components, reducing UI code duplication by 35%."
+      ]
+    },
+    {
+      "title": "Domato — Food Ordering Web Application",
+      "date": "Duration: 1 month",
+      "stack": "React.js · JavaScript · Tailwind CSS · REST APIs",
+      "points": [
+        "Designed and built the complete frontend of an end-to-end food ordering SPA using React.js, with dynamic cart management, real-time UI updates, and intuitive navigation flows.",
+        "Integrated REST APIs to load and render restaurant and menu data dynamically across the application.",
+        "Designed a scalable component architecture enabling reuse across 8+ page views with zero state management conflicts."
+      ]
+    }
+  ]
+}

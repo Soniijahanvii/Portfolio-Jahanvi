@@ -1,0 +1,489 @@
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+#storyPage[open] {
+  display: block;
+}
+#storyPage .bio {
+  margin-bottom: 0;
+}
+#storyPage::backdrop {
+  background: #f5f1ea;
+}
+#grid .phone div span:after {
+  content: none;
+}
+#grid button {
+  height: auto;
+}
+#grid h3 {
+  font-size: min(2.32vw, 3.4svh);
+}
+#links a {
+  display: block;
+}
+#belt > div > div {
+  min-height: 265px;
+}
+#filters {
+  max-width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#badge i {
+  font-size: 18px;
+}
+#topper {
+  z-index: 2;
+}
+#stats strong {
+  font-size: min(2.7vw, 4.5vh);
+}
+#stats div {
+  min-height: 92px;
+}
+.projectPage article > a {
+  margin-top: 20px;
+}
+@media (max-width: 700px) {
+  #grid h3 {
+    font-size: 5.6vw;
+  }
+  #stats strong {
+    font-size: 5vw;
+  }
+  #filters button {
+    font-size: 3.4vw;
+    padding: 7px 9px;
+  }
+  #notes h2 {
+    max-width: 94vw;
+  }
+  #work {
+    padding-inline: 0;
+  }
+  #belt p {
+    font-size: 17px;
+  }
+}
+
+#brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+#brand span {
+  font:
+    500 14px/1.2 "Courier New",
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  white-space: nowrap;
+}
+#brand svg {
+  width: 59px;
+  transform: rotate(-7deg);
+}
+#stage {
+  background-image:
+    linear-gradient(#37281e13 1px, transparent 1px),
+    linear-gradient(90deg, #37281e13 1px, transparent 1px) !important;
+  background-size: 22px 22px !important;
+  background-position: center !important;
+}
+#filters button {
+  transition:
+    box-shadow 0.28s,
+    border-color 0.28s,
+    color 0.28s;
+}
+#filters button:not(.on):hover {
+  border-color: transparent;
+  box-shadow: none;
+  color: #501e25;
+}
+.nextProject {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border-top: 1px solid #241b1c30;
+  padding: 24px 0;
+  margin: 32px auto 0;
+  width: 100%;
+  text-align: left;
+}
+.nextProject span {
+  color: #634f4b;
+  font-size: 15px;
+}
+.nextProject strong {
+  font: 500 clamp(19px, 2.3vw, 32px) var(--font);
+  letter-spacing: -0.04em;
+  text-align: right;
+  transition: translate 0.25s;
+}
+.nextProject:hover strong {
+  translate: 5px 0;
+}
+@media (max-width: 800px) {
+  #brand {
+    gap: 4px;
+  }
+  #brand svg {
+    width: 36px;
+  }
+  #brand span {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+  nav {
+    gap: 12px;
+    width: 94%;
+  }
+}
+@media (max-width: 470px) {
+  #brand span {
+    white-space: normal;
+    width: 57px;
+    font-size: 10px;
+  }
+  #brand svg {
+    width: 30px;
+  }
+  nav {
+    gap: 9px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 355px) {
+  nav {
+    font-size: 11px;
+    gap: 7px;
+  }
+  #brand svg {
+    width: 23px;
+  }
+}
+.cv{width:min(900px,76%);margin:0 auto;text-align:left;padding:8vh 0;font:16px/1.65 Geist,Arial,sans-serif}
+.cvHead{background:#501e25;color:#fff9ee;border-radius:22px;padding:clamp(24px,4vw,48px)}
+.cv h1{font:500 clamp(40px,5vw,68px)/1.1 var(--font);margin:0;padding:0}
+.cv em{font-size:28px;color:#f4cfad}
+.cv a:hover{text-decoration:underline}
+.cv .download{font-size:15px;padding:10px 20px;background:#fff9ee;color:#501e25;border-radius:50px}
+.cv section{text-align:left;padding:32px 0;border-bottom:1px solid #501e2533}
+.cv h2{font-size:clamp(29px,3vw,40px);margin-bottom:20px;color:#501e25}
+.cv h3{margin:0;font-size:23px;letter-spacing:-.02em;max-width:none;line-height:1.3}
+.cv p{margin:8px 0 0;font:inherit;max-width:none;text-wrap:wrap}
+.cv .entry+.entry{margin-top:32px}
+.cv .stack,.cv .entry span{color:#784b42;font-size:14px;margin-top:6px}
+.cv li{margin:9px 0}.cv li::marker{color:#853947}
+.cv ul{padding-left:22px;margin:12px 0 0}
+.skillLine{display:grid;grid-template-columns:220px 1fr;gap:12px;padding:8px 0}
+@media(max-width:800px){.cv{width:90%;padding-top:100px;font-size:15px}.skillLine{grid-template-columns:1fr;gap:2px}.cv h3{font-size:20px}.cvHead{padding:20px}.cv .download{font-size:14px}}
+#contact h2{text-align:left;margin-bottom:3svh;font-size:clamp(30px,4.2vw,64px)}
+#contact h2 em{font-size:1.1em;color:#e5bd93}
+@media(max-width:700px){
+ #heading i{font-size:min(5.8vw,25px)}
+ #work h2,#notes h2{font-size:7.3vw}
+ #contact h2{font-size:8vw}
+}
+/* Third Hero Card */
+#stage[data-n="2"] {
+  background-color: #f5f1ea;
+}
+
+.face.last {
+  background: #4b1922;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f5f1ea;
+  text-align: center;
+  overflow: hidden;
+}
+
+.face.last::after {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.profession-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: min(5.6svh, 10vw);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin-top: -35px;
+  position: relative;
+  z-index: 2;
+}
+
+.profession-desc {
+  font-family: "Geist", sans-serif;
+  font-size: min(1.6svh, 3vw);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #f5f1eacc;
+  margin-top: 26px;
+  position: relative;
+  z-index: 2;
+}
+
+.face.last b {
+  position: absolute;
+  bottom: 8%;
+  font-family: "Clash Display", sans-serif;
+  font-size: min(2.1svh, 3.8vw);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+/* Second Section Scroll Duration */
+#story {
+  height: 300svh;
+}
+
+#scene {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+
+/* Common Animation */
+#stats,
+#lab {
+  transition:
+    transform 1.3s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s ease,
+    filter 1s ease;
+
+  will-change: transform, opacity, filter;
+}
+
+/* First Slide Visible */
+#scene:not(.second) #stats {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+  pointer-events: auto;
+  transition-delay: 0.35s;
+}
+
+/* First Slide Exit */
+#scene.second #stats {
+  opacity: 0;
+  transform: translateY(-100px) scale(0.9);
+  filter: blur(10px);
+  pointer-events: none;
+  transition-delay: 0s;
+}
+
+/* Second Slide Initially Hidden */
+#scene:not(.second) #lab {
+  opacity: 0;
+  transform: translateY(120px) scale(0.9);
+  filter: blur(10px);
+  pointer-events: none;
+  transition-delay: 0s;
+}
+
+/* Second Slide Smooth Entry */
+#scene.second #lab {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+  pointer-events: auto;
+  transition-delay: 0.45s;
+}
+
+/* Individual Elements Animation */
+#lab > div {
+  transition:
+    transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s ease;
+}
+
+#scene:not(.second) #lab > div {
+  transform: translateY(70px);
+  opacity: 0;
+}
+
+#scene.second #lab > div {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+#scene.second #lab > div:nth-of-type(1) {
+  transition-delay: 0.45s;
+}
+
+#scene.second #lab > div:nth-of-type(2) {
+  transition-delay: 0.55s;
+}
+
+#scene.second #lab > div:nth-of-type(3) {
+  transition-delay: 0.65s;
+}
+
+#scene.second #lab > div:nth-of-type(4) {
+  transition-delay: 0.75s;
+}
+
+#scene.second #lab > div:nth-of-type(5) {
+  transition-delay: 0.85s;
+}
+
+#scene.second #lab > div:nth-of-type(6) {
+  transition-delay: 0.95s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #stats,
+  #lab,
+  #lab > div {
+    transition: none !important;
+  }
+}
+/* Footer Section */
+#contact {
+  background-color: #4b1b22;
+  padding: 100px 7%;
+}
+
+/* Footer Text */
+#contact #links > a {
+  display: block;
+  width: 100%;
+  font-family: "Clash Display", sans-serif;
+  font-size: clamp(48px, 6.7vw, 120px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  color: #f5f1ea;
+  padding: 24px 0;
+  border-top: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#contact #links > a:last-child {
+  border-bottom: none;
+}
+
+/* Text Movement */
+#contact #links > a > span {
+  display: inline-block;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#contact #links > a:hover > span {
+  transform: translateX(28px);
+}
+
+/* Italic Words */
+#contact #links em {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+  font-family: "Instrument Serif", serif;
+  font-size: 1.08em;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-left: 6px;
+  padding: 0 5px;
+  color: #f5f1ea;
+  background: none;
+}
+
+/* Hand Drawn Highlight Effect */
+#contact #links em::before {
+  content: "";
+  position: absolute;
+  inset: 8% -2% 5% -2%;
+  background: #d5ab7355;
+  z-index: -1;
+  border-radius: 5px;
+  opacity: 1;
+  transform: scaleX(1) rotate(-1deg);
+  transform-origin: left center;
+
+  clip-path: polygon(
+    0% 8%,
+    5% 4%,
+    20% 5%,
+    40% 2%,
+    60% 0%,
+    75% 3%,
+    90% 5%,
+    99% 4%,
+    100% 95%,
+    85% 97%,
+    65% 96%,
+    45% 100%,
+    25% 98%,
+    5% 99%,
+    0% 95%
+  );
+
+  transition: background 0.4s ease, transform 0.5s ease;
+}
+
+/* Hover Highlight */
+#contact #links > a:hover em::before {
+  background: #d5ab7380;
+  transform: scaleX(1.04) rotate(1deg);
+}
+
+/* Highlight Drawing Animation */
+#contact #links.seen em::before {
+  animation: drawHighlight 0.9s ease both;
+}
+
+#contact #links > a:nth-child(2) em::before {
+  animation-delay: 0.2s;
+}
+
+#contact #links > a:nth-child(3) em::before {
+  animation-delay: 0.4s;
+}
+
+#contact #links > a:nth-child(4) em::before {
+  animation-delay: 0.6s;
+}
+
+@keyframes drawHighlight {
+  from {
+    scale: 0 1;
+  }
+  to {
+    scale: 1 1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  #contact {
+    padding: 70px 5%;
+  }
+
+  #contact #links > a {
+    font-size: 7.5vw;
+    padding: 20px 0;
+  }
+
+  #contact #links em {
+    margin-left: 3px;
+    padding: 0 3px;
+  }
+
+  #contact #links > a:hover > span {
+    transform: translateX(10px);
+  }
+}

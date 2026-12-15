@@ -1,0 +1,19 @@
+Copy these paths inside public/ and restart npm run dev or rebuild.
+assets/jj.jpg
+assets/Jahanvi_Soni-Resume.pdf
+assets/projects-screenshots/Sirican-dashboard/dashboard.png
+assets/projects-screenshots/Sirican-dashboard/Dashboard.mp4
+assets/projects-screenshots/RIE/RIE.png
+assets/projects-screenshots/RIE/RIE.mp4
+assets/projects-screenshots/wedding-web/wedding-web.png
+assets/projects-screenshots/Wedding-web/wedding-web.mp4
+assets/projects-screenshots/HRH/hrh.png
+assets/projects-screenshots/HRH/HRH.mp4
+assets/projects-screenshots/dfurn/dfurn.png
+assets/projects-screenshots/dfurn/dfurn.mp4
+assets/projects-screenshots/banyanroots/banyanroots.png
+assets/projects-screenshots/banyanroots/banyanroots.mp4
+assets/projects-screenshots/heyconcrete/heyconcrete.png
+assets/projects-screenshots/heyconcrete/heyconcrete.mp4
+assets/projects-screenshots/vedanta/vedanta.png
+assets/projects-screenshots/vedanta/vedanta.mp4

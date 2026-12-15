@@ -1,0 +1,513 @@
+/* html.reading {
+  overflow: hidden;
+}
+#storyPage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: #f5f1ea;
+  color: #221a1a;
+  overflow: auto;
+  overscroll-behavior: contain;
+  z-index: 30;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  scrollbar-gutter: stable;
+}
+#storyPage:not([hidden]) {
+  animation: unfold 0.55s cubic-bezier(0.2, 0.75, 0.2, 1) both;
+}
+@keyframes unfold {
+  from {
+    clip-path: inset(100% 0 0);
+    opacity: 0.3;
+  }
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+#storyPage .return {
+  position: fixed;
+  left: 8.4vw;
+  top: 10svh;
+  border-radius: 50%;
+  background: #fbf8f3;
+  box-shadow: var(--shadow);
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  z-index: 99;
+  color: #281c1c;
+}
+.return:hover {
+  translate: -4px 0;
+}
+#storyPage h2 {
+  padding-top: 12svh;
+  font: 400 min(2.95vw, 6svh) / 1.12 var(--font);
+  width: 65%;
+  margin: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+#storyPage em {
+  font-size: 1.04em;
+  background: linear-gradient(transparent 20%, #dec39794 20% 90%, transparent);
+  letter-spacing: -0.02em;
+}
+#orbit {
+  position: relative;
+  width: min(35vw, 75svh);
+  aspect-ratio: 1;
+  margin: 39svh auto 0;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  isolation: isolate;
+}
+#orbit button {
+  position: absolute;
+  width: 38%;
+  aspect-ratio: 1;
+  left: 31%;
+  top: 31%;
+  will-change: transform;
+  box-shadow: 0 6px 14px #4024151f;
+  background: linear-gradient(150deg, #b1c2af, #b57653);
+  border-radius: 3px;
+  overflow: hidden;
+  cursor: grab;
+}
+#orbit img,
+.bio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+#orbit button:focus-visible {
+  outline: 5px solid #7c352b;
+}
+#caption {
+  position: absolute;
+  inset: 0 21%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  text-transform: uppercase;
+  font:
+    500 clamp(10px, 0.92vw, 18px) Geist,
+    Arial;
+  letter-spacing: 0.22em;
+  pointer-events: none;
+}
+.bio {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 3vw;
+  width: 79%;
+  margin: 40svh auto 24svh;
+  align-items: start;
+  font:
+    400 clamp(16px, 1.12vw, 24px) / 1.5 Geist,
+    Arial;
+}
+.bio p {
+  margin: 0;
+}
+.bio p:last-child {
+  align-self: end;
+}
+.bio img {
+  aspect-ratio: 4/5;
+  height: auto;
+  border-radius: 6px;
+}
+#storyPage footer {
+  margin: 0 1vw 1vw;
+  border-radius: 10px;
+  background: #2c2021;
+  min-height: 52svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6vw 3vw 2vw;
+  gap: 3vw;
+}
+#storyPage footer h2 {
+  padding: 0;
+  width: auto;
+  font-size: 3.65vw;
+}
+#storyPage footer div {
+  display: flex;
+  gap: 12px;
+}
+#storyPage footer :is(button, a) {
+  display: grid;
+  place-items: center;
+  width: clamp(44px, 3.4vw, 70px);
+  aspect-ratio: 1;
+  background: #f5f1ea;
+  color: #261b1b;
+  border-radius: 30%;
+  font: bold 22px Arial;
+  transition: transform 0.3s;
+}
+#storyPage footer :is(button, a):hover {
+  transform: translateY(-5px) rotate(-7deg);
+}
+#storyPage footer small {
+  width: 100%;
+  padding-top: 2vw;
+  margin-top: 3vw;
+  border-top: 1px solid #fff2;
+  color: #ece2d8;
+}
+@media (max-width: 760px) {
+  #storyPage .return {
+    left: 5%;
+    top: 3svh;
+    width: 38px;
+    height: 38px;
+  }
+  #storyPage h2 {
+    width: 91%;
+    font-size: 6.4vw;
+    padding-top: 15svh;
+  }
+  #storyPage h2 br {
+    display: none;
+  }
+  #orbit {
+    width: 66vw;
+    margin-top: 24svh;
+  }
+  .bio {
+    margin: 25svh auto 14svh;
+    width: 83%;
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  #storyPage footer {
+    gap: 32px;
+    padding: 54px 6% 24px;
+    min-height: 40svh;
+  }
+  #storyPage footer h2 {
+    font-size: 8vw;
+  }
+  #storyPage footer small {
+    padding-top: 24px;
+  }
+} */
+
+html.reading {
+  overflow: hidden;
+}
+
+/* About Page - Dotted Background */
+#storyPage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+
+  background-color: #f5f1ea;
+  background-image: radial-gradient(
+    circle,
+    rgba(55, 40, 30, 0.22) 1px,
+    transparent 1.2px
+  );
+  background-size: 16px 16px;
+  background-position: center;
+
+  color: #221a1a;
+  overflow: auto;
+  overscroll-behavior: contain;
+  z-index: 30;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  scrollbar-gutter: stable;
+}
+
+/* Page Opening Animation */
+#storyPage:not([hidden]) {
+  animation: unfold 0.55s cubic-bezier(0.2, 0.75, 0.2, 1) both;
+}
+
+@keyframes unfold {
+  from {
+    clip-path: inset(100% 0 0);
+    opacity: 0.3;
+  }
+
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+
+/* Back Button */
+#storyPage .return {
+  position: fixed;
+  left: 8.4vw;
+  top: 10svh;
+  border-radius: 50%;
+  background: #fbf8f3;
+  box-shadow: var(--shadow);
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  z-index: 99;
+  color: #281c1c;
+  transition: translate 0.3s ease;
+}
+
+.return:hover {
+  translate: -4px 0;
+}
+
+/* Default Heading */
+#storyPage h2 {
+  padding-top: 12svh;
+  font: 400 min(2.95vw, 6svh) / 1.12 var(--font);
+  width: 65%;
+  margin: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* Main About Heading */
+#storyPage > h2 {
+  padding-top: 15svh;
+  font-family: var(--font);
+  font-size: clamp(48px, 5vw, 75px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  width: 85%;
+  max-width: 1500px;
+  margin: 0 auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* Italic Highlight */
+#storyPage em {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.04em;
+  font-weight: 400;
+  font-style: italic;
+  background: linear-gradient(
+    transparent 20%,
+    #dec39794 20% 90%,
+    transparent 90%
+  );
+  letter-spacing: -0.02em;
+}
+
+#storyPage > h2 em {
+  font-size: 1.08em;
+  padding: 0 6px;
+}
+
+/* Circular Photo Gallery */
+#orbit {
+  position: relative;
+  width: min(35vw, 75svh);
+  aspect-ratio: 1;
+  margin: 39svh auto 0;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  isolation: isolate;
+}
+
+#orbit button {
+  position: absolute;
+  width: 38%;
+  aspect-ratio: 1;
+  left: 31%;
+  top: 31%;
+  will-change: transform;
+  box-shadow: 0 6px 14px #4024151f;
+  background: linear-gradient(150deg, #b1c2af, #b57653);
+  border-radius: 3px;
+  overflow: hidden;
+  cursor: grab;
+}
+
+#orbit img,
+.bio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+#orbit button:focus-visible {
+  outline: 5px solid #7c352b;
+}
+
+/* Gallery Center Caption */
+#caption {
+  position: absolute;
+  inset: 0 21%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  text-transform: uppercase;
+  font: 500 clamp(10px, 0.92vw, 18px) Geist, Arial;
+  letter-spacing: 0.22em;
+  pointer-events: none;
+}
+
+/* About Bio Section */
+.bio {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 3vw;
+  width: 79%;
+  margin: 40svh auto 24svh;
+  align-items: start;
+  font: 400 clamp(16px, 1.12vw, 24px) / 1.5 Geist, Arial;
+}
+
+.bio p {
+  margin: 0;
+}
+
+.bio p:last-child {
+  align-self: end;
+}
+
+.bio img {
+  aspect-ratio: 4/5;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* About Footer */
+#storyPage footer {
+  margin: 0 1vw 1vw;
+  border-radius: 10px;
+  background: #2c2021;
+  min-height: 52svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6vw 3vw 2vw;
+  gap: 3vw;
+}
+
+#storyPage footer h2 {
+  padding: 0;
+  width: auto;
+  font-size: 3.65vw;
+}
+
+#storyPage footer div {
+  display: flex;
+  gap: 12px;
+}
+
+#storyPage footer :is(button, a) {
+  display: grid;
+  place-items: center;
+  width: clamp(44px, 3.4vw, 70px);
+  aspect-ratio: 1;
+  background: #f5f1ea;
+  color: #261b1b;
+  border-radius: 30%;
+  font: bold 22px Arial;
+  transition: transform 0.3s;
+}
+
+#storyPage footer :is(button, a):hover {
+  transform: translateY(-5px) rotate(-7deg);
+}
+
+#storyPage footer small {
+  width: 100%;
+  padding-top: 2vw;
+  margin-top: 3vw;
+  border-top: 1px solid #fff2;
+  color: #ece2d8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 760px) {
+  #storyPage {
+    background-size: 14px 14px;
+  }
+
+  #storyPage .return {
+    left: 5%;
+    top: 3svh;
+    width: 38px;
+    height: 38px;
+  }
+
+  #storyPage h2 {
+    width: 91%;
+    font-size: 6.4vw;
+    padding-top: 15svh;
+  }
+
+  #storyPage > h2 {
+    width: 92%;
+    font-size: clamp(32px, 8.5vw, 48px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    padding-top: 14svh;
+  }
+
+  #storyPage > h2 em {
+    font-size: 1.08em;
+    padding: 0 4px;
+  }
+
+  #storyPage h2 br {
+    display: none;
+  }
+
+  #orbit {
+    width: 66vw;
+    margin-top: 24svh;
+  }
+
+  .bio {
+    margin: 25svh auto 14svh;
+    width: 83%;
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  #storyPage footer {
+    gap: 32px;
+    padding: 54px 6% 24px;
+    min-height: 40svh;
+  }
+
+  #storyPage footer h2 {
+    font-size: 8vw;
+  }
+
+  #storyPage footer small {
+    padding-top: 24px;
+  }
+}
